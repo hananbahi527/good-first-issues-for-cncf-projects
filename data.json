@@ -2823,6 +2823,24 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
+    "title": "[Docs] Follow-up to #21256: Homepage hero logo still sits almost flush against the navbar",
+    "url": "https://github.com/meshery/meshery/issues/24572",
+    "labels": [
+      "help wanted",
+      "area/docs",
+      "language/markdown",
+      "framework/hugo"
+    ],
+    "created_at": "2026-11-28T18:24:42Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
     "title": "[Docs] Quick Start Guide: explain kubeconfig, context, Scoop and out-of-cluster for new users",
     "url": "https://github.com/meshery/meshery/issues/24534",
     "labels": [
@@ -3247,24 +3265,6 @@
       "kind/chore"
     ],
     "created_at": "2026-09-01T15:03:14Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[README] [Enhancement] Ensure installation one-liner is prominent and accessible",
-    "url": "https://github.com/meshery/meshery/issues/21668",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-08-28T20:47:16Z"
   },
   {
     "repo": "metal3-io/baremetal-operator",
@@ -21088,6 +21088,23 @@
     "subcategory": "Service Proxy",
     "description": "Envoy is an open source edge and service proxy, designed for cloud-native applications",
     "ai_related": false,
+    "title": "tcp_proxy: RST from upstream discards already-buffered response data instead of flushing downstream",
+    "url": "https://github.com/envoyproxy/envoy/issues/49659",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "area/tcp_proxy"
+    ],
+    "created_at": "2026-11-27T14:14:41Z"
+  },
+  {
+    "repo": "envoyproxy/envoy",
+    "tier": "Graduated",
+    "lang": "C++",
+    "category": "Orchestration & Management",
+    "subcategory": "Service Proxy",
+    "description": "Envoy is an open source edge and service proxy, designed for cloud-native applications",
+    "ai_related": false,
     "title": "Envoy exits on an IPv6 address with a zone id when it writes a PROXY protocol v2 header upstream",
     "url": "https://github.com/envoyproxy/envoy/issues/49645",
     "labels": [
@@ -21096,6 +21113,40 @@
       "area/proxy_proto"
     ],
     "created_at": "2026-11-27T00:18:31Z"
+  },
+  {
+    "repo": "envoyproxy/envoy",
+    "tier": "Graduated",
+    "lang": "C++",
+    "category": "Orchestration & Management",
+    "subcategory": "Service Proxy",
+    "description": "Envoy is an open source edge and service proxy, designed for cloud-native applications",
+    "ai_related": false,
+    "title": "Inconsistent -bin gRPC metadata encoding in Http::HeaderMap double-encodes grpc-trace-bin",
+    "url": "https://github.com/envoyproxy/envoy/issues/49627",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "area/grpc"
+    ],
+    "created_at": "2026-11-25T20:42:22Z"
+  },
+  {
+    "repo": "envoyproxy/envoy",
+    "tier": "Graduated",
+    "lang": "C++",
+    "category": "Orchestration & Management",
+    "subcategory": "Service Proxy",
+    "description": "Envoy is an open source edge and service proxy, designed for cloud-native applications",
+    "ai_related": false,
+    "title": "Design Proposal: Migrate mcp_filter to ai_protocol_manager",
+    "url": "https://github.com/envoyproxy/envoy/issues/49588",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "area/mcp"
+    ],
+    "created_at": "2026-11-24T17:54:22Z"
   },
   {
     "repo": "envoyproxy/envoy",
@@ -21548,61 +21599,6 @@
       "help wanted"
     ],
     "created_at": "2025-11-17T14:03:01Z"
-  },
-  {
-    "repo": "envoyproxy/envoy",
-    "tier": "Graduated",
-    "lang": "C++",
-    "category": "Orchestration & Management",
-    "subcategory": "Service Proxy",
-    "description": "Envoy is an open source edge and service proxy, designed for cloud-native applications",
-    "ai_related": false,
-    "title": "Support OIDC Discovery in jwt_authn filter",
-    "url": "https://github.com/envoyproxy/envoy/issues/41974",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "area/jwt_authn"
-    ],
-    "created_at": "2025-11-12T01:19:27Z"
-  },
-  {
-    "repo": "envoyproxy/envoy",
-    "tier": "Graduated",
-    "lang": "C++",
-    "category": "Orchestration & Management",
-    "subcategory": "Service Proxy",
-    "description": "Envoy is an open source edge and service proxy, designed for cloud-native applications",
-    "ai_related": false,
-    "title": "Compression and decompression of gRPC through envoy proxy",
-    "url": "https://github.com/envoyproxy/envoy/issues/41893",
-    "labels": [
-      "bug",
-      "help wanted",
-      "no stalebot",
-      "area/http",
-      "area/compression"
-    ],
-    "created_at": "2025-11-07T10:24:03Z"
-  },
-  {
-    "repo": "envoyproxy/envoy",
-    "tier": "Graduated",
-    "lang": "C++",
-    "category": "Orchestration & Management",
-    "subcategory": "Service Proxy",
-    "description": "Envoy is an open source edge and service proxy, designed for cloud-native applications",
-    "ai_related": false,
-    "title": "feat: Credential Injection for ext_authz and ext_proc calls",
-    "url": "https://github.com/envoyproxy/envoy/issues/41767",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "no stalebot",
-      "area/ext_authz",
-      "area/ext_proc"
-    ],
-    "created_at": "2025-10-29T18:59:23Z"
   },
   {
     "repo": "loxilb-io/loxilb",
@@ -30152,25 +30148,6 @@
     "subcategory": "Application Definition & Image Build",
     "description": "Make shipping applications more enjoyable",
     "ai_related": false,
-    "title": "[Enhancement] Move controller-runtime from the main-branch pin to the v0.26.0 release",
-    "url": "https://github.com/kubevela/kubevela/issues/7451",
-    "labels": [
-      "good first issue",
-      "priority/important-soon",
-      "area/cli",
-      "area/testing",
-      "type/enhancement"
-    ],
-    "created_at": "2026-10-12T07:16:00Z"
-  },
-  {
-    "repo": "kubevela/kubevela",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Application Definition & Image Build",
-    "description": "Make shipping applications more enjoyable",
-    "ai_related": false,
     "title": "invalid labelSelector: in conflictsWith is ignored",
     "url": "https://github.com/kubevela/kubevela/issues/7315",
     "labels": [
@@ -30663,7 +30640,7 @@
     "labels": [
       "kind/bug",
       "good-first-issue",
-      "lifecycle/stale",
+      "lifecycle/rotten",
       "area/operator",
       "sig/control-plane"
     ],
@@ -31170,6 +31147,24 @@
       "lifecycle/frozen"
     ],
     "created_at": "2021-02-02T20:05:09Z"
+  },
+  {
+    "repo": "oras-project/oras",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "App Definition and Development",
+    "subcategory": "Application Definition & Image Build",
+    "description": "ORAS is the tool for working with OCI Artifacts",
+    "ai_related": false,
+    "title": "ci: default workflow permissions to read and require code owner review on main",
+    "url": "https://github.com/oras-project/oras/issues/2414",
+    "labels": [
+      "help wanted",
+      "good first issue",
+      "ci",
+      "github_actions"
+    ],
+    "created_at": "2026-11-28T19:29:47Z"
   },
   {
     "repo": "oras-project/oras",
@@ -40349,14 +40344,117 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "A hub with release tracking off still shows the hub and spoke upgrade kill switches",
-    "url": "https://github.com/hivecommons/hive/issues/20253",
+    "title": "[scanner] Read sandbox review spools on the Forgejo request relay",
+    "url": "https://github.com/hivecommons/hive/issues/20308",
+    "labels": [
+      "help wanted",
+      "agent/scanner",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-11-28T19:00:40Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[selfreport] unclassified_error_repeated: hub heartbeat collect budget exceeded — slowest collectors (in-flight = still…",
+    "url": "https://github.com/hivecommons/hive/issues/20300",
     "labels": [
       "help wanted",
       "stage/040-covered-by-pr",
       "hive/claimed-by-human"
     ],
-    "created_at": "2026-11-28T07:03:06Z"
+    "created_at": "2026-11-28T18:35:08Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[scanner] Forgejo kick text: say hive-review, --record-verdict included, is not served",
+    "url": "https://github.com/hivecommons/hive/issues/20291",
+    "labels": [
+      "help wanted",
+      "agent/scanner",
+      "hive/claimed-by-scanner",
+      "stage/040-covered-by-pr",
+      "has-open-pr"
+    ],
+    "created_at": "2026-11-28T18:06:13Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "Forgejo-only hive: `hive-review --record-verdict` is rejected like every review request, and the CLI says the verdict was recorded",
+    "url": "https://github.com/hivecommons/hive/issues/20288",
+    "labels": [
+      "help wanted",
+      "stage/040-covered-by-pr"
+    ],
+    "created_at": "2026-11-28T17:59:07Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "knowledge: nothing reviews repository knowledge for freshness, and a git source reports its clone time as the file date",
+    "url": "https://github.com/hivecommons/hive/issues/20278",
+    "labels": [
+      "help wanted",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-11-28T16:54:10Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "guide: HIVE_FLOW says clogged because one old PR or the surge time says so, with merged_sample=0 on a repo that merged 95 PRs",
+    "url": "https://github.com/hivecommons/hive/issues/20273",
+    "labels": [
+      "help wanted",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-11-28T16:14:19Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "feature: support Sign in with ChatGPT for Codex agents, so a host gets its own limited share of a ChatGPT plan",
+    "url": "https://github.com/hivecommons/hive/issues/20272",
+    "labels": [
+      "help wanted",
+      "stage/045-needs-decision"
+    ],
+    "created_at": "2026-11-28T16:05:13Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40383,23 +40481,6 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[scanner] Forgejo-only hive: give agents a read tool for a pull request or issue",
-    "url": "https://github.com/hivecommons/hive/issues/20230",
-    "labels": [
-      "help wanted",
-      "agent/scanner",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-11-28T02:38:42Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
     "title": "🐛 bug: the hold guard counts the hive's own merge-from-main pushes as drift, and a dashboard \"Release\" can never lift the re-hold",
     "url": "https://github.com/hivecommons/hive/issues/20164",
     "labels": [
@@ -40408,22 +40489,6 @@
       "hive/claimed-by-human"
     ],
     "created_at": "2026-11-27T18:12:05Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 bug: agent workdirs keep the pod fsGroup gid after a kubelet re-group, so every clone inherits it and the permissions watcher warns about it forever",
-    "url": "https://github.com/hivecommons/hive/issues/20162",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-11-27T17:56:22Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40490,23 +40555,6 @@
       "stage/045-needs-decision"
     ],
     "created_at": "2026-11-27T01:45:55Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 bug: ACMM `acmm:cross-session-knowledge` credits `.knowledge/`, which Hive's indexer skips, but not `docs/knowledge/`, which Hive reads",
-    "url": "https://github.com/hivecommons/hive/issues/20128",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr",
-      "hive/partially-addressed"
-    ],
-    "created_at": "2026-11-27T01:16:53Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40630,22 +40678,6 @@
       "hive/claimed-by-human"
     ],
     "created_at": "2026-11-24T15:21:33Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ Enforce the push broker's sign-off rules on in-pod agent pushes at the egress proxy",
-    "url": "https://github.com/hivecommons/hive/issues/19297",
-    "labels": [
-      "help wanted",
-      "stage/010-actionable"
-    ],
-    "created_at": "2026-11-19T17:34:35Z"
   },
   {
     "repo": "hivecommons/hive",
