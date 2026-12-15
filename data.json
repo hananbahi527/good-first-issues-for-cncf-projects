@@ -832,6 +832,23 @@
     "subcategory": "Automation & Configuration",
     "description": "Cadence is a distributed, scalable, durable, and highly available fault-oblivious stateful code platform.",
     "ai_related": false,
+    "title": "Accept --domain_id in cadence admin workflow refresh-tasks",
+    "url": "https://github.com/cadence-workflow/cadence/issues/8880",
+    "labels": [
+      "good-first-issue",
+      "help-wanted",
+      "kind/feature"
+    ],
+    "created_at": "2026-12-15T13:39:10Z"
+  },
+  {
+    "repo": "cadence-workflow/cadence",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Cadence is a distributed, scalable, durable, and highly available fault-oblivious stateful code platform.",
+    "ai_related": false,
     "title": "SemaphoreMetadataManager bypasses all persistence wrappers (no metrics, rate limiting, or error injection)",
     "url": "https://github.com/cadence-workflow/cadence/issues/8454",
     "labels": [
@@ -3037,24 +3054,6 @@
       "framework/jekyll"
     ],
     "created_at": "2025-09-21T06:25:23Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[Docs] Fix mislabeled Database figure caption and add alt text to Architecture diagrams",
-    "url": "https://github.com/meshery/meshery/issues/25602",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-12-14T06:41:08Z"
   },
   {
     "repo": "meshery/meshery",
@@ -6162,28 +6161,6 @@
     "subcategory": "Security & Compliance",
     "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
     "ai_related": false,
-    "title": "Selecting one realm client profile checks other profiles in the Add client profile dialog",
-    "url": "https://github.com/keycloak/keycloak/issues/56059",
-    "labels": [
-      "kind/bug",
-      "area/admin/ui",
-      "help wanted",
-      "team/core-shared",
-      "status/auto-expire",
-      "status/auto-bump",
-      "priority/normal",
-      "backport/26.8"
-    ],
-    "created_at": "2026-12-10T11:12:01Z"
-  },
-  {
-    "repo": "keycloak/keycloak",
-    "tier": "Incubating",
-    "lang": "Java",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-    "ai_related": false,
     "title": "organization:* pins a user with one organization to it across token refreshes",
     "url": "https://github.com/keycloak/keycloak/issues/56021",
     "labels": [
@@ -6543,27 +6520,6 @@
     "subcategory": "Security & Compliance",
     "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
     "ai_related": false,
-    "title": "LDAP group synchronization hangs indefinitely when Batch Size for Sync is set to 0",
-    "url": "https://github.com/keycloak/keycloak/issues/55311",
-    "labels": [
-      "kind/bug",
-      "area/ldap",
-      "help wanted",
-      "team/core-iam",
-      "status/auto-expire",
-      "status/auto-bump",
-      "priority/normal"
-    ],
-    "created_at": "2026-11-18T13:13:18Z"
-  },
-  {
-    "repo": "keycloak/keycloak",
-    "tier": "Incubating",
-    "lang": "Java",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-    "ai_related": false,
     "title": "Token request returns invalid_client_credentials when a database failover drops the JDBC connection",
     "url": "https://github.com/keycloak/keycloak/issues/55309",
     "labels": [
@@ -6790,6 +6746,47 @@
       "team/core-authn"
     ],
     "created_at": "2026-11-10T07:47:10Z"
+  },
+  {
+    "repo": "keycloak/keycloak",
+    "tier": "Incubating",
+    "lang": "Java",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+    "ai_related": false,
+    "title": "Passkey error on the first broker login re-authentication page drops the prefilled username and shows the registration link",
+    "url": "https://github.com/keycloak/keycloak/issues/54943",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "area/authentication/webauthn",
+      "status/auto-expire",
+      "status/auto-bump",
+      "priority/normal",
+      "team/core-authn"
+    ],
+    "created_at": "2026-11-09T17:43:02Z"
+  },
+  {
+    "repo": "keycloak/keycloak",
+    "tier": "Incubating",
+    "lang": "Java",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+    "ai_related": false,
+    "title": "AuthZEN: `resource.properties` and `context` share one attribute namespace, and `context` silently overrides resource properties",
+    "url": "https://github.com/keycloak/keycloak/issues/54848",
+    "labels": [
+      "area/authorization-services",
+      "kind/bug",
+      "help wanted",
+      "team/core-iam",
+      "status/auto-bump",
+      "priority/normal"
+    ],
+    "created_at": "2026-11-08T15:57:20Z"
   },
   {
     "repo": "keylime/keylime",
@@ -7592,6 +7589,21 @@
       "hacktoberfest"
     ],
     "created_at": "2021-12-13T09:21:43Z"
+  },
+  {
+    "repo": "kubescape/kubescape",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "Kubescape is an open source security and compliance platform that scans clusters, Kubernetes manifest files (YAML files, and Helm charts), code repositories, container registries and images. It detects misconfigurations according to frameworks such as the NSA-CISA,  MITRE ATT&CK® and CIS, as well as software vulnerabilities, and calculates risk scores.",
+    "ai_related": false,
+    "title": "[Privacy] Audit and protect custom policy identities in `--hide` and `--encrypt` reports",
+    "url": "https://github.com/kubescape/kubescape/issues/6758",
+    "labels": [
+      "good first issue"
+    ],
+    "created_at": "2026-12-14T18:14:38Z"
   },
   {
     "repo": "kubescape/kubescape",
@@ -11580,6 +11592,22 @@
     "created_at": "2026-12-03T07:47:13Z"
   },
   {
+    "repo": "rook/rook",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Runtime",
+    "subcategory": "Cloud Native Storage",
+    "description": "Storage Orchestration for Kubernetes",
+    "ai_related": false,
+    "title": "CephNodeNetworkPacketErrors for unrelated node",
+    "url": "https://github.com/rook/rook/issues/18496",
+    "labels": [
+      "bug",
+      "help wanted"
+    ],
+    "created_at": "2026-10-04T00:37:55Z"
+  },
+  {
     "repo": "velero-io/velero",
     "tier": "Sandbox",
     "lang": "Go",
@@ -15306,6 +15334,22 @@
       "question"
     ],
     "created_at": "2020-09-11T05:56:46Z"
+  },
+  {
+    "repo": "project-hami/hami",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Orchestration & Management",
+    "subcategory": "Scheduling & Orchestration",
+    "description": "Heterogeneous AI Computing Virtualization Middleware",
+    "ai_related": false,
+    "title": "Webhook denies privileged or node-bound pods that list a device count of 0",
+    "url": "https://github.com/Project-HAMi/HAMi/issues/3737",
+    "labels": [
+      "kind/bug",
+      "good first issue"
+    ],
+    "created_at": "2026-12-15T03:13:38Z"
   },
   {
     "repo": "karmada-io/karmada",
@@ -19456,23 +19500,6 @@
       "priority/important-soon"
     ],
     "created_at": "2023-04-01T08:16:52Z"
-  },
-  {
-    "repo": "volcano-sh/volcano",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A Kubernetes native system for high-performance workloads",
-    "ai_related": false,
-    "title": "CI: Run E2E tests across multiple Kubernetes versions",
-    "url": "https://github.com/volcano-sh/volcano/issues/6479",
-    "labels": [
-      "help wanted",
-      "area/test",
-      "area/ci"
-    ],
-    "created_at": "2026-12-07T09:36:40Z"
   },
   {
     "repo": "volcano-sh/volcano",
@@ -26807,24 +26834,6 @@
     "subcategory": "Application Definition & Image Build",
     "description": "Backstage is an open platform for building developer portals",
     "ai_related": false,
-    "title": "AzureUrlReader doesn't back off or fall back to cache on Azure DevOps rate-limit signals",
-    "url": "https://github.com/backstage/backstage/issues/35756",
-    "labels": [
-      "good first issue",
-      "priority:contrib-needed",
-      "area:catalog",
-      "stale"
-    ],
-    "created_at": "2026-09-17T06:44:15Z"
-  },
-  {
-    "repo": "backstage/backstage",
-    "tier": "Incubating",
-    "lang": "TypeScript",
-    "category": "App Definition and Development",
-    "subcategory": "Application Definition & Image Build",
-    "description": "Backstage is an open platform for building developer portals",
-    "ai_related": false,
     "title": "OpenAPI package generation emits duplicate imports across tags and exits 0 after lint failure",
     "url": "https://github.com/backstage/backstage/issues/35578",
     "labels": [
@@ -27243,6 +27252,24 @@
       "no stale"
     ],
     "created_at": "2023-12-18T21:06:20Z"
+  },
+  {
+    "repo": "backstage/backstage",
+    "tier": "Incubating",
+    "lang": "TypeScript",
+    "category": "App Definition and Development",
+    "subcategory": "Application Definition & Image Build",
+    "description": "Backstage is an open platform for building developer portals",
+    "ai_related": false,
+    "title": "🚀 Feature: Write instructions for installing and configuring plugins",
+    "url": "https://github.com/backstage/backstage/issues/21920",
+    "labels": [
+      "area:documentation",
+      "type:suggestion",
+      "good first issue",
+      "no stale"
+    ],
+    "created_at": "2023-12-18T20:26:32Z"
   },
   {
     "repo": "backstage/backstage",
@@ -28543,7 +28570,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Subscription Fallthru Inconsistency",
     "url": "https://github.com/dapr/dapr/issues/8737",
@@ -28559,7 +28586,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Add more descriptive logging for component startup failure",
     "url": "https://github.com/dapr/dapr/issues/8236",
@@ -28575,7 +28602,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Release Expectations: Clarify discrepancies and update to be easier for end users to understand",
     "url": "https://github.com/dapr/dapr/issues/8188",
@@ -28592,7 +28619,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Dapr sidecar-injector doesn't clean up Kubernetes Service resources",
     "url": "https://github.com/dapr/dapr/issues/7933",
@@ -28609,7 +28636,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Enable OpenSSF Scorecard to enhance security practices across the project",
     "url": "https://github.com/dapr/dapr/issues/7893",
@@ -28625,7 +28652,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Automated service creation on ingress deployment via DaemonSet",
     "url": "https://github.com/dapr/dapr/issues/7725",
@@ -28641,7 +28668,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Service invocation via request header removes trailing slash",
     "url": "https://github.com/dapr/dapr/issues/7686",
@@ -28657,7 +28684,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Cryptography API",
     "url": "https://github.com/dapr/dapr/issues/7491",
@@ -28672,7 +28699,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Placement API",
     "url": "https://github.com/dapr/dapr/issues/7490",
@@ -28687,7 +28714,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Metadata API",
     "url": "https://github.com/dapr/dapr/issues/7489",
@@ -28702,7 +28729,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Health API",
     "url": "https://github.com/dapr/dapr/issues/7488",
@@ -28717,7 +28744,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Workflow API",
     "url": "https://github.com/dapr/dapr/issues/7487",
@@ -28732,7 +28759,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Distributed Lock API",
     "url": "https://github.com/dapr/dapr/issues/7486",
@@ -28747,7 +28774,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Configuration API",
     "url": "https://github.com/dapr/dapr/issues/7485",
@@ -28762,7 +28789,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Secrets API",
     "url": "https://github.com/dapr/dapr/issues/7484",
@@ -28777,7 +28804,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Bindings API",
     "url": "https://github.com/dapr/dapr/issues/7483",
@@ -28792,7 +28819,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: PubSub API",
     "url": "https://github.com/dapr/dapr/issues/7482",
@@ -28807,7 +28834,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: State API",
     "url": "https://github.com/dapr/dapr/issues/7481",
@@ -28822,7 +28849,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Service Invocation API",
     "url": "https://github.com/dapr/dapr/issues/7480",
@@ -28837,7 +28864,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Resiliency metrics: add metrics for retry, circuit breaker",
     "url": "https://github.com/dapr/dapr/issues/7476",
@@ -28853,7 +28880,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Error Standardization: Actors API",
     "url": "https://github.com/dapr/dapr/issues/7425",
@@ -28868,7 +28895,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Dapr Sidecar still Ready when \"failed to load components\"",
     "url": "https://github.com/dapr/dapr/issues/7326",
@@ -28887,7 +28914,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Support for \"x-api-key\" header for App callback over HTTP",
     "url": "https://github.com/dapr/dapr/issues/7147",
@@ -28906,7 +28933,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Workflow: Make polling for wait_for_workflow_completion use an exponential delay",
     "url": "https://github.com/dapr/dapr/issues/7200",
@@ -28924,7 +28951,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Declarative subscription CRD controller allows creation of invalid subscriptions",
     "url": "https://github.com/dapr/dapr/issues/6721",
@@ -28940,7 +28967,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Change Component/Configuration/Subscription CRDs apiVersion to v1",
     "url": "https://github.com/dapr/dapr/issues/6582",
@@ -28956,7 +28983,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Add port option to app health check",
     "url": "https://github.com/dapr/dapr/issues/6288",
@@ -28972,7 +28999,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "E2E to validade CloudEvent UUID due to regression in 1.10",
     "url": "https://github.com/dapr/dapr/issues/5962",
@@ -28992,7 +29019,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Topic fanout support in PubSub subscription",
     "url": "https://github.com/dapr/dapr/issues/5647",
@@ -29014,7 +29041,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Proposal: Use workflow_dispatch for dapr-bot commands",
     "url": "https://github.com/dapr/dapr/issues/5526",
@@ -29031,7 +29058,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Dapr state store encryption should switch to AES-CBC",
     "url": "https://github.com/dapr/dapr/issues/6027",
@@ -29049,7 +29076,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Proposal: use container DNS for Windows containers in Docker Desktop instead of localhost",
     "url": "https://github.com/dapr/dapr/issues/5490",
@@ -29065,7 +29092,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Errors invoking actors on K8s cluster restart",
     "url": "https://github.com/dapr/dapr/issues/4881",
@@ -29083,7 +29110,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Can we use request/streaming way to implement input binding or sub message",
     "url": "https://github.com/dapr/dapr/issues/2531",
@@ -29103,7 +29130,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Consolidate retries across Dapr (Finish retry across all building blocks (service invocation, state management))",
     "url": "https://github.com/dapr/dapr/issues/1289",
@@ -29121,7 +29148,7 @@
     "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Application Definition & Image Build",
-    "description": "",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
     "ai_related": false,
     "title": "Support Actor Self Deletion.",
     "url": "https://github.com/dapr/dapr/issues/1002",
@@ -30958,6 +30985,40 @@
     "subcategory": "Application Definition & Image Build",
     "description": "An open-source tool for developers to work with containers and Kubernetes with an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from the desktop.",
     "ai_related": false,
+    "title": "Dropdown: `ariaLabel` is set on a wrapper `<div>`, so the trigger button has no accessible name",
+    "url": "https://github.com/podman-desktop/podman-desktop/issues/20575",
+    "labels": [
+      "help wanted",
+      "area/renderer 📈",
+      "domain/ui-components"
+    ],
+    "created_at": "2026-12-15T13:46:54Z"
+  },
+  {
+    "repo": "podman-desktop/podman-desktop",
+    "tier": "Sandbox",
+    "lang": "TypeScript",
+    "category": "App Definition and Development",
+    "subcategory": "Application Definition & Image Build",
+    "description": "An open-source tool for developers to work with containers and Kubernetes with an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from the desktop.",
+    "ai_related": false,
+    "title": "Build image: the build argument `Key` and `Value` inputs have no accessible names",
+    "url": "https://github.com/podman-desktop/podman-desktop/issues/20574",
+    "labels": [
+      "help wanted",
+      "area/renderer 📈",
+      "domain/ui-components"
+    ],
+    "created_at": "2026-12-15T13:45:07Z"
+  },
+  {
+    "repo": "podman-desktop/podman-desktop",
+    "tier": "Sandbox",
+    "lang": "TypeScript",
+    "category": "App Definition and Development",
+    "subcategory": "Application Definition & Image Build",
+    "description": "An open-source tool for developers to work with containers and Kubernetes with an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from the desktop.",
+    "ai_related": false,
     "title": "\"Extension\" repeated way too many times on Installed page.",
     "url": "https://github.com/podman-desktop/podman-desktop/issues/13104",
     "labels": [
@@ -31081,6 +31142,23 @@
       "docs"
     ],
     "created_at": "2020-06-11T15:34:18Z"
+  },
+  {
+    "repo": "radius-project/radius",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "App Definition and Development",
+    "subcategory": "Application Definition & Image Build",
+    "description": "Radius is a cloud-native application platform that enables developers and the platform engineers that support them to collaborate on delivering and managing cloud-native applications that follow organizational best practices for cost, operations and security, by default.",
+    "ai_related": false,
+    "title": "Rename `--kubecontext` to `--context` on `rad install`, `uninstall`, `upgrade`, and `rollback kubernetes`",
+    "url": "https://github.com/radius-project/radius/issues/14061",
+    "labels": [
+      "good first issue",
+      "triaged",
+      "feature"
+    ],
+    "created_at": "2026-12-04T23:38:48Z"
   },
   {
     "repo": "radius-project/radius",
@@ -32398,6 +32476,22 @@
     "subcategory": "Continuous Integration & Delivery",
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
+    "title": "Upgrade agent-sandbox module to kubernetes-sigs/agent-sandbox from `v0.4.6` to `v1.0.14`",
+    "url": "https://github.com/openchoreo/openchoreo/issues/5871",
+    "labels": [
+      "good first issue",
+      "Type/Improvement"
+    ],
+    "created_at": "2026-12-14T20:22:27Z"
+  },
+  {
+    "repo": "openchoreo/openchoreo",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "App Definition and Development",
+    "subcategory": "Continuous Integration & Delivery",
+    "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
+    "ai_related": true,
     "title": "RenderedRelease deletion gets stuck when the cluster agent can't list a kind in spec.resources",
     "url": "https://github.com/openchoreo/openchoreo/issues/5856",
     "labels": [
@@ -32865,22 +32959,6 @@
     "created_at": "2026-04-01T05:25:25Z"
   },
   {
-    "repo": "openchoreo/openchoreo",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Continuous Integration & Delivery",
-    "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
-    "ai_related": true,
-    "title": "Users are not given a clear indication in the Backstage console when Workflow Plane is not installed",
-    "url": "https://github.com/openchoreo/openchoreo/issues/2978",
-    "labels": [
-      "good first issue",
-      "Type/Improvement"
-    ],
-    "created_at": "2026-03-30T06:00:02Z"
-  },
-  {
     "repo": "openkruise/kruise",
     "tier": "Incubating",
     "lang": "Go",
@@ -33028,22 +33106,6 @@
       "type/feature"
     ],
     "created_at": "2026-02-26T00:24:17Z"
-  },
-  {
-    "repo": "pipe-cd/pipecd",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Continuous Integration & Delivery",
-    "description": "GitOps style continuous delivery platform that provides consistent deployment and operations experience for any applications",
-    "ai_related": false,
-    "title": "Docs: Need to document more `piped` installation options",
-    "url": "https://github.com/pipe-cd/pipecd/issues/6541",
-    "labels": [
-      "good first issue",
-      "area/docs-v1"
-    ],
-    "created_at": "2026-02-23T09:01:44Z"
   },
   {
     "repo": "pipe-cd/pipecd",
@@ -35361,23 +35423,6 @@
     "subcategory": "Continuous Optimization",
     "description": "OpenCost provides visibility into current and historical Kubernetes spend and resource allocation.",
     "ai_related": false,
-    "title": "Default PRODUCT_ANALYTICS_ENABLED to false, or remove it",
-    "url": "https://github.com/opencost/opencost/issues/4335",
-    "labels": [
-      "enhancement",
-      "good first issue",
-      "security"
-    ],
-    "created_at": "2026-12-12T22:31:04Z"
-  },
-  {
-    "repo": "opencost/opencost",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Continuous Optimization",
-    "description": "OpenCost provides visibility into current and historical Kubernetes spend and resource allocation.",
-    "ai_related": false,
     "title": "Confine config and export file writes with os.Root",
     "url": "https://github.com/opencost/opencost/issues/4330",
     "labels": [
@@ -36166,24 +36211,6 @@
     "subcategory": "Observability",
     "description": "Extensible open source multi-cluster Kubernetes user interface",
     "ai_related": false,
-    "title": "frontend: activity: Add unit tests for Activity component",
-    "url": "https://github.com/kubernetes-sigs/headlamp/issues/8796",
-    "labels": [
-      "kind/feature",
-      "good first issue",
-      "frontend",
-      "testing"
-    ],
-    "created_at": "2026-11-27T17:10:58Z"
-  },
-  {
-    "repo": "kubernetes-sigs/headlamp",
-    "tier": "Sandbox",
-    "lang": "TypeScript",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Extensible open source multi-cluster Kubernetes user interface",
-    "ai_related": false,
     "title": "docs: Broken links and anchors reported by docusaurus",
     "url": "https://github.com/kubernetes-sigs/headlamp/issues/7640",
     "labels": [
@@ -36212,23 +36239,6 @@
       "quality"
     ],
     "created_at": "2026-04-23T04:50:53Z"
-  },
-  {
-    "repo": "kubernetes-sigs/headlamp",
-    "tier": "Sandbox",
-    "lang": "TypeScript",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Extensible open source multi-cluster Kubernetes user interface",
-    "ai_related": false,
-    "title": "DeleteMultipleButton (0% coverage) in `frontend/src/components/common/Resource/DeleteMultipleButton.tsx` - Create DeleteMultipleButton.stories.tsx with button enabled showing selection count, button disabled with no selection, batch delete confirmation dialog, delete progress indicator, and partial failure error state",
-    "url": "https://github.com/kubernetes-sigs/headlamp/issues/4691",
-    "labels": [
-      "good first issue",
-      "frontend",
-      "testing"
-    ],
-    "created_at": "2026-02-12T12:32:02Z"
   },
   {
     "repo": "kubernetes-sigs/headlamp",
@@ -37420,6 +37430,21 @@
       "help wanted"
     ],
     "created_at": "2026-11-15T21:19:06Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
+    "title": "[ci]: Run several integration batteries per job to stop repeating storage setup",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10161",
+    "labels": [
+      "help wanted"
+    ],
+    "created_at": "2026-11-14T05:09:12Z"
   },
   {
     "repo": "jaegertracing/jaeger",
@@ -38671,24 +38696,6 @@
     "subcategory": "Observability",
     "description": "The Prometheus monitoring system and time series database",
     "ai_related": false,
-    "title": "tsdb benchmarks: create consistent way for periodic commits",
-    "url": "https://github.com/prometheus/prometheus/issues/15872",
-    "labels": [
-      "help wanted",
-      "priority/P3",
-      "benchmark",
-      "component/tsdb"
-    ],
-    "created_at": "2025-01-28T10:34:47Z"
-  },
-  {
-    "repo": "prometheus/prometheus",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "The Prometheus monitoring system and time series database",
-    "ai_related": false,
     "title": "promql: option to preserve comments in parser",
     "url": "https://github.com/prometheus/prometheus/issues/15871",
     "labels": [
@@ -38926,6 +38933,25 @@
       "kind/feature"
     ],
     "created_at": "2024-04-16T15:50:25Z"
+  },
+  {
+    "repo": "prometheus/prometheus",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "The Prometheus monitoring system and time series database",
+    "ai_related": false,
+    "title": "Proposal: Cache expanded postings on TSDB",
+    "url": "https://github.com/prometheus/prometheus/issues/13657",
+    "labels": [
+      "help wanted",
+      "kind/enhancement",
+      "not-as-easy-as-it-looks",
+      "priority/P3",
+      "component/tsdb"
+    ],
+    "created_at": "2024-02-27T22:22:23Z"
   },
   {
     "repo": "thanos-io/thanos",
@@ -40145,17 +40171,18 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[scanner] Active stacking: re-target relay-built stack layers through the relay ownership record",
-    "url": "https://github.com/hivecommons/hive/issues/22911",
+    "title": "🐛 Knuckle Overview cannot read Claude subscription usage",
+    "url": "https://github.com/hivecommons/hive/issues/23923",
     "labels": [
+      "bug",
       "good first issue",
       "help wanted",
-      "agent/scanner",
+      "kind/bug",
       "stage/010-actionable",
       "hive/partially-addressed",
-      "hive/claimed-by-human"
+      "v6"
     ],
-    "created_at": "2026-12-11T01:27:06Z"
+    "created_at": "2026-12-14T18:05:55Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40165,8 +40192,8 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 [v6] Hive merges a contributor PR it labelled no-dco, and a PR referencing a blocked issue, with no person in the loop",
-    "url": "https://github.com/hivecommons/hive/issues/23856",
+    "title": "🐛 terminating pod accepts contributor relays after its shutdown drain, so every upgrade bounces relays twice",
+    "url": "https://github.com/hivecommons/hive/issues/24088",
     "labels": [
       "bug",
       "help wanted",
@@ -40175,7 +40202,7 @@
       "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-14T12:19:02Z"
+    "created_at": "2026-12-15T12:51:15Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40185,16 +40212,17 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "✨ [v6] A PR escalated by the fix-loop cap stays parked on a person even after the hive's own triage names the exact fix",
-    "url": "https://github.com/hivecommons/hive/issues/23854",
+    "title": "🐛 audit hash chain breaks on every hosted-spoke rollout: surge pods reuse seq numbers and spill merge copies rows unsealed",
+    "url": "https://github.com/hivecommons/hive/issues/24087",
     "labels": [
-      "enhancement",
+      "bug",
       "help wanted",
-      "kind/feature",
+      "kind/bug",
       "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-14T11:48:13Z"
+    "created_at": "2026-12-15T12:48:15Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40204,13 +40232,16 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[selfreport] unclassified_error_repeated: caveman hook missing; disabling plugin for this launch",
-    "url": "https://github.com/hivecommons/hive/issues/23846",
+    "title": "🐛 fix-pr dispatch released as orphaned while still being sent, so one PR runs on several relay lanes at once",
+    "url": "https://github.com/hivecommons/hive/issues/24085",
     "labels": [
+      "bug",
       "help wanted",
-      "stage/040-covered-by-pr"
+      "kind/bug",
+      "stage/010-actionable",
+      "v6"
     ],
-    "created_at": "2026-12-14T10:42:30Z"
+    "created_at": "2026-12-15T12:43:13Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40220,14 +40251,16 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🔧 [v7] v7-sync workflow failing on conflict since Dec 10 — top-up needed to publish :edge with current v6 content",
-    "url": "https://github.com/hivecommons/hive/issues/23843",
+    "title": "🐛 Reopening an issue does not clear contributor completion cooldown",
+    "url": "https://github.com/hivecommons/hive/issues/24084",
     "labels": [
+      "bug",
       "help wanted",
-      "needs-triage",
-      "stage/015-triage-needed"
+      "kind/bug",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
     ],
-    "created_at": "2026-12-14T10:27:16Z"
+    "created_at": "2026-12-15T12:37:00Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40237,14 +40270,144 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "RFC: Contributor backends droid, codewhale, kiro, grok, hermes, Herdr transport, Orca detection",
-    "url": "https://github.com/hivecommons/hive/issues/23842",
+    "title": "[selfreport] unclassified_error_repeated: discord webhook send returned status",
+    "url": "https://github.com/hivecommons/hive/issues/24081",
     "labels": [
       "help wanted",
-      "needs-triage",
-      "stage/018-open-for-discussion"
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
     ],
-    "created_at": "2026-12-14T10:27:13Z"
+    "created_at": "2026-12-15T12:14:37Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[selfreport] unclassified_error_repeated: legacy decision label: listing open carriers failed",
+    "url": "https://github.com/hivecommons/hive/issues/24079",
+    "labels": [
+      "help wanted",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-12-15T11:39:18Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[selfreport] unclassified_error_repeated: issue stage labels: merged full-fix PR issue close failed",
+    "url": "https://github.com/hivecommons/hive/issues/24062",
+    "labels": [
+      "help wanted",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-12-15T05:03:57Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 Model rankings still split one model into several rows by spelling (trailing dot, quantization suffixes)",
+    "url": "https://github.com/hivecommons/hive/issues/24041",
+    "labels": [
+      "bug",
+      "help wanted",
+      "kind/bug",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-15T03:28:32Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 Model rankings: every PR's difficulty is \"unknown\" on knuckle, so the difficulty adjustment does nothing",
+    "url": "https://github.com/hivecommons/hive/issues/24040",
+    "labels": [
+      "bug",
+      "help wanted",
+      "kind/bug",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-15T03:28:30Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🤖 v7-sync resolver should bump the crux pin itself when v6 adds crux API",
+    "url": "https://github.com/hivecommons/hive/issues/24038",
+    "labels": [
+      "help wanted",
+      "triage/accepted",
+      "hive/verified-open",
+      "stage/010-actionable",
+      "hive/partially-addressed"
+    ],
+    "created_at": "2026-12-15T03:16:43Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[spektacular] RFC: Close pull requests from unapproved authors, per repository (v6)",
+    "url": "https://github.com/hivecommons/hive/issues/23935",
+    "labels": [
+      "help wanted",
+      "hive/partially-addressed",
+      "hive/claimed-by-human",
+      "stage/018-open-for-discussion",
+      "origin/dashboard",
+      "v6"
+    ],
+    "created_at": "2026-12-14T19:02:41Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[selfreport] unclassified_error_repeated: close-on-merge: could not read merged PR",
+    "url": "https://github.com/hivecommons/hive/issues/23931",
+    "labels": [
+      "help wanted",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-12-14T18:38:27Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40262,177 +40425,6 @@
       "stage/018-open-for-discussion"
     ],
     "created_at": "2026-12-14T09:23:17Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "Static model lists: weekly freshness report",
-    "url": "https://github.com/hivecommons/hive/issues/23822",
-    "labels": [
-      "help wanted",
-      "stage/045-needs-decision",
-      "static-model-freshness"
-    ],
-    "created_at": "2026-12-14T07:39:21Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ feature: persist contained agy OAuth credentials across bounded runs without exposing host ~/.gemini",
-    "url": "https://github.com/hivecommons/hive/issues/23818",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "needs-triage",
-      "stage/015-triage-needed"
-    ],
-    "created_at": "2026-12-14T07:25:06Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ [v6] Flag open PRs that port the same upstream commit or advisory as duplicates",
-    "url": "https://github.com/hivecommons/hive/issues/23767",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "kind/feature",
-      "stage/040-covered-by-pr",
-      "v6"
-    ],
-    "created_at": "2026-12-14T01:44:07Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "RFC: Hub MCP server for fleet-wide hive management",
-    "url": "https://github.com/hivecommons/hive/issues/23448",
-    "labels": [
-      "help wanted",
-      "hive/verified-open",
-      "approved-direction",
-      "hive/partially-addressed",
-      "stage/045-needs-decision"
-    ],
-    "created_at": "2026-12-12T20:08:13Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[guide] Deprecate 17 stale knowledge-store entries still injected into kicks (owner-only hivectl knowledge state)",
-    "url": "https://github.com/hivecommons/hive/issues/23349",
-    "labels": [
-      "documentation",
-      "help wanted",
-      "agent/guide",
-      "needs-human",
-      "approved-direction"
-    ],
-    "created_at": "2026-12-12T14:26:32Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ skins: tablet and iPad touch-first rules, Split View widths",
-    "url": "https://github.com/hivecommons/hive/issues/23030",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "triage/accepted",
-      "hive/verified-open",
-      "approved-direction",
-      "stage/040-covered-by-pr",
-      "hive/partially-addressed",
-      "v6"
-    ],
-    "created_at": "2026-12-11T13:11:34Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[scanner] ✨ Active stacking: measure open-to-merge, CI runs and refresh heads with and without stacking",
-    "url": "https://github.com/hivecommons/hive/issues/22849",
-    "labels": [
-      "help wanted",
-      "agent/scanner",
-      "stage/040-covered-by-pr",
-      "hive/partially-addressed"
-    ],
-    "created_at": "2026-12-10T18:23:33Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[scanner] ✨ Active stacking: dispatch dependent work as the next layer of a native stack",
-    "url": "https://github.com/hivecommons/hive/issues/22846",
-    "labels": [
-      "help wanted",
-      "agent/scanner",
-      "hive/verified-open",
-      "approved-direction",
-      "stage/020-claimed",
-      "hive/partially-addressed",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-10T18:22:16Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ Active stacking: open dependent and bundled hive work as GitHub native stacks",
-    "url": "https://github.com/hivecommons/hive/issues/22840",
-    "labels": [
-      "help wanted",
-      "hive/verified-open",
-      "stage/010-actionable",
-      "hive/partially-addressed"
-    ],
-    "created_at": "2026-12-10T18:09:29Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40528,24 +40520,6 @@
       "proposal"
     ],
     "created_at": "2026-11-07T19:48:28Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "📝 RFC: cut over Crux development to hivecommons/crux on 2026-11-16",
-    "url": "https://github.com/hivecommons/hive/issues/17004",
-    "labels": [
-      "help wanted",
-      "hold",
-      "kind/design",
-      "proposal"
-    ],
-    "created_at": "2026-11-07T15:33:26Z"
   },
   {
     "repo": "hivecommons/hive",
