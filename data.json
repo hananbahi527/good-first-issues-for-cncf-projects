@@ -2520,25 +2520,6 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
-    "title": "[Docs] Clarify OpenAPI and CUE usage in Model Schema documentation",
-    "url": "https://github.com/meshery/meshery/issues/25618",
-    "labels": [
-      "help wanted",
-      "good first issue",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-12-14T10:32:10Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
     "title": "[Docs] Update Meshery Operator CRDs reference to include v1alpha2 support",
     "url": "https://github.com/meshery/meshery/issues/25591",
     "labels": [
@@ -3063,6 +3044,26 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
+    "title": "[UI] Migrate Playwright models spec to use Playwright Page Object Model",
+    "url": "https://github.com/meshery/meshery/issues/15372",
+    "labels": [
+      "kind/enhancement",
+      "help wanted",
+      "good first issue",
+      "language/javascript",
+      "component/ui",
+      "framework/react"
+    ],
+    "created_at": "2025-07-15T12:23:29Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
     "title": "[Docs] fix spelling typos in contributing to Meshery Cli reference",
     "url": "https://github.com/meshery/meshery/issues/25497",
     "labels": [
@@ -3309,23 +3310,6 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
-    "title": "[CI] Docs deploy: size handling re-measures the site and checks out previews before knowing they fit",
-    "url": "https://github.com/meshery/meshery/issues/24068",
-    "labels": [
-      "help wanted",
-      "area/ci",
-      "area/devops"
-    ],
-    "created_at": "2026-11-21T02:10:59Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
     "title": "[CI] Include the exact failing log lines (and a direct link to them) in the model-generator failure email",
     "url": "https://github.com/meshery/meshery/issues/23888",
     "labels": [
@@ -3436,6 +3420,39 @@
       "area/devops"
     ],
     "created_at": "2026-10-16T13:00:46Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "[Docs] Right-side Table of Contents lacks scrollspy highlighting and auto-scroll for active sections",
+    "url": "https://github.com/meshery/meshery/issues/22393",
+    "labels": [
+      "help wanted",
+      "area/docs",
+      "language/markdown",
+      "framework/hugo"
+    ],
+    "created_at": "2026-10-15T21:30:18Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "Upgrade to Go 1.27.1",
+    "url": "https://github.com/meshery/meshery/issues/22386",
+    "labels": [
+      "help wanted"
+    ],
+    "created_at": "2026-10-14T23:50:30Z"
   },
   {
     "repo": "metal3-io/baremetal-operator",
@@ -6103,26 +6120,6 @@
     "subcategory": "Security & Compliance",
     "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
     "ai_related": false,
-    "title": "Use browser router instead of hash router for admin ui",
-    "url": "https://github.com/keycloak/keycloak/issues/32979",
-    "labels": [
-      "kind/enhancement",
-      "area/admin/ui",
-      "good first issue",
-      "help wanted",
-      "team/core-shared",
-      "priority/low"
-    ],
-    "created_at": "2024-09-16T10:47:26Z"
-  },
-  {
-    "repo": "keycloak/keycloak",
-    "tier": "Incubating",
-    "lang": "Java",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-    "ai_related": false,
     "title": "Need username validator when importing from LDAP",
     "url": "https://github.com/keycloak/keycloak/issues/32640",
     "labels": [
@@ -6173,27 +6170,6 @@
       "area/organizations"
     ],
     "created_at": "2026-12-09T15:16:42Z"
-  },
-  {
-    "repo": "keycloak/keycloak",
-    "tier": "Incubating",
-    "lang": "Java",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-    "ai_related": false,
-    "title": "local-date validator accepts a valid date followed by trailing text",
-    "url": "https://github.com/keycloak/keycloak/issues/56002",
-    "labels": [
-      "kind/bug",
-      "area/user-profile",
-      "help wanted",
-      "team/core-iam",
-      "status/auto-expire",
-      "status/auto-bump",
-      "priority/normal"
-    ],
-    "created_at": "2026-12-09T12:01:49Z"
   },
   {
     "repo": "keycloak/keycloak",
@@ -6787,6 +6763,27 @@
       "priority/normal"
     ],
     "created_at": "2026-11-08T15:57:20Z"
+  },
+  {
+    "repo": "keycloak/keycloak",
+    "tier": "Incubating",
+    "lang": "Java",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+    "ai_related": false,
+    "title": "Review the payload for linking IdPs to organizations for better `application/json` content type compatibility",
+    "url": "https://github.com/keycloak/keycloak/issues/54674",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "team/core-iam",
+      "priority/low",
+      "status/auto-expire",
+      "status/auto-bump",
+      "area/organizations"
+    ],
+    "created_at": "2026-11-05T09:01:38Z"
   },
   {
     "repo": "keylime/keylime",
@@ -7589,21 +7586,6 @@
       "hacktoberfest"
     ],
     "created_at": "2021-12-13T09:21:43Z"
-  },
-  {
-    "repo": "kubescape/kubescape",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Kubescape is an open source security and compliance platform that scans clusters, Kubernetes manifest files (YAML files, and Helm charts), code repositories, container registries and images. It detects misconfigurations according to frameworks such as the NSA-CISA,  MITRE ATT&CK® and CIS, as well as software vulnerabilities, and calculates risk scores.",
-    "ai_related": false,
-    "title": "[Privacy] Audit and protect custom policy identities in `--hide` and `--encrypt` reports",
-    "url": "https://github.com/kubescape/kubescape/issues/6758",
-    "labels": [
-      "good first issue"
-    ],
-    "created_at": "2026-12-14T18:14:38Z"
   },
   {
     "repo": "kubescape/kubescape",
@@ -9920,22 +9902,6 @@
       "priority/backlog"
     ],
     "created_at": "2026-09-21T21:41:18Z"
-  },
-  {
-    "repo": "spiffe/spire",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Key Management",
-    "description": "The SPIFFE Runtime Environment",
-    "ai_related": false,
-    "title": "k8s + gvisor",
-    "url": "https://github.com/spiffe/spire/issues/7272",
-    "labels": [
-      "help wanted",
-      "priority/backlog"
-    ],
-    "created_at": "2026-09-07T21:00:09Z"
   },
   {
     "repo": "spiffe/spire",
@@ -13180,25 +13146,6 @@
       "help wanted"
     ],
     "created_at": "2022-01-24T11:12:01Z"
-  },
-  {
-    "repo": "podman-container-tools/podman",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Runtime",
-    "subcategory": "Container Runtime",
-    "description": "A set of tools providing full management of container lifecycle, including Podman, Buildah, and Skopeo, which manage containers and images without requiring a daemon or root privileges.",
-    "ai_related": false,
-    "title": "JSON output for podman system hyperv-prep",
-    "url": "https://github.com/podman-container-tools/podman/issues/29860",
-    "labels": [
-      "Good First Issue",
-      "kind/feature",
-      "stale-issue",
-      "volunteers-wanted",
-      "windows"
-    ],
-    "created_at": "2026-09-29T17:25:22Z"
   },
   {
     "repo": "podman-container-tools/podman",
@@ -18325,923 +18272,6 @@
       "good first issue"
     ],
     "created_at": "2026-06-08T10:59:13Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Deleting a VolumeAttributesClass on the WDS never completes: held back by the finalizer the WDS applies",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4077",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-12-05T01:45:50Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: A Pod that uses a DRA ResourceClaim is never created on the edges (the work agent drops spec.resourceClaims[].resourceClaimName)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4073",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-12-01T19:16:03Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: A service-account-token Secret is continuously deleted on the edges and re-created at every resync (loop indefinitely continues)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4072",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-12-01T19:11:54Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: A MutatingWebhookConfiguration created on the WDS for downsync is enforced by the WDS itself, which then wrongfully rejects the objects it covers",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4071",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/010-actionable",
-      "stage/stalled"
-    ],
-    "created_at": "2026-12-01T18:51:47Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Objects of some kinds are silently never downsynced, with no condition, event or log",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4070",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-12-01T18:44:49Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Late state reconciliation lets a CronJob launch a Job from an edge change that blocks the CronJob for good",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4069",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-12-01T18:37:00Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Late state reconciliation cannot undo effects of running controllers (e.g. a broken StatefulSet)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4068",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-12-01T18:23:11Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: A Job with manualSelector: true is never created on the edges (its spec.selector is stripped)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4065",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-11-30T05:57:45Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: A recreate on the WDS caught by a disconnect makes the edge object flip between the old and the new spec (sub-issue of #4062)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4064",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-11-30T05:26:23Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Recreating a broken StatefulSet on the WDS does not fix it on the edges (sub-issue of #4062)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4063",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/010-actionable",
-      "stage/stalled"
-    ],
-    "created_at": "2026-11-30T04:40:37Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: A recreate on the WDS (delete, then create) is delivered to the edges as an in-place update (Race Condition)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4062",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-11-30T04:11:40Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: flake in ginkgo test case \"singleton status creation and deletion\"",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4036",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-11-02T05:57:54Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: transient error reading a Namespace is treated as \"no match\" and withdraws workloads from WECs",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4029",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-26T12:44:23Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: a Pod pinned to a node of the target cluster can never be deleted through the WDS",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4028",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-24T22:54:19Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: a label removed on the WDS is never removed on the edges",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4027",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-24T19:49:17Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: BindingPolicy namespaceSelectors does not re-evaluate objects when Namespace labels change",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4016",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-18T08:52:43Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: template expansion failure deletes previously propagated workloads",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4014",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-17T17:14:47Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: CSIDriver config updates are delivered as delete + re-create of the driver; edge drift on the same fields is invisible",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4008",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-14T19:02:05Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug:  Pod image updates are not synced in either direction (hub updates never delivered, edge drift never reverted)`",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4007",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-14T18:45:18Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug:  Service edge drift on delivered fields is never reconciled (only selector and type are defended)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4006",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-14T18:36:30Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Service transformation turns a valid hub object into one the edges refuse (externalTrafficPolicy stripped, healthCheckNodePort kept)",
-    "url": "https://github.com/kubestellar/kubestellar/issues/4005",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-10-14T18:20:28Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Host-type WDS is not an isolated authoring space — hub-local node downsyncs to spokes",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3980",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "needs-sha"
-    ],
-    "created_at": "2026-08-20T14:50:37Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Static Service clusterIP / nodePort lost on downsync — wrap strips cluster-local fields",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3978",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-08-19T21:13:43Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: Static PV/PVC bind fail - hub clears claimRef.uid absent on WDS",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3977",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-08-19T18:46:50Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "🐝 Hive Advisory Report",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3976",
-    "labels": [
-      "help wanted",
-      "hive/advisory"
-    ],
-    "created_at": "2026-08-19T14:07:09Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: `defer close(stopper)` inside GVR informer setup loop causes `panic: close of closed channel` when a CRD is removed at runtime",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3969",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "lifecycle/stale",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-08-01T07:03:37Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "Support Wildcards [*] and Array Traversal in Custom JSONPath Parser",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3965",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-07-29T16:10:37Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "[Bug]: Create/delete ping-pong loop when Edge node controller correctly deletes an invalid synced Pod",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3964",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-07-28T22:50:43Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "bug: HPA on Edge causes infinite reconcile loop (ping-pong) with Hub over Deployment replicas`",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3962",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-07-28T20:52:34Z"
-  },
-  {
-    "repo": "kubestellar/kubestellar",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
-    "ai_related": false,
-    "title": "[Bug]: Hub recreates TTL-cleaned Jobs causing endless re-execution loops",
-    "url": "https://github.com/kubestellar/kubestellar/issues/3961",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-07-28T17:12:53Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "Release process should also work for v1 branch",
-    "url": "https://github.com/kubereboot/kured/issues/1246",
-    "labels": [
-      "github_actions",
-      "good first issue"
-    ],
-    "created_at": "2025-10-31T16:40:14Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "Dependabot does not maintain v1 branch",
-    "url": "https://github.com/kubereboot/kured/issues/1245",
-    "labels": [
-      "enhancement",
-      "github_actions",
-      "good first issue",
-      "security"
-    ],
-    "created_at": "2025-10-31T16:38:38Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "Uncordon immediately after drain failure",
-    "url": "https://github.com/kubereboot/kured/issues/1129",
-    "labels": [
-      "bug",
-      "good first issue",
-      "FEATURE-v2"
-    ],
-    "created_at": "2025-05-19T12:33:50Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "Silencing alerts in alertmanager should be ignored in kured",
-    "url": "https://github.com/kubereboot/kured/issues/499",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "good first issue",
-      "keep",
-      "FEATURE-v2"
-    ],
-    "created_at": "2022-01-18T09:34:50Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "Add pull request template",
-    "url": "https://github.com/kubereboot/kured/issues/424",
-    "labels": [
-      "github_actions",
-      "good first issue",
-      "docs",
-      "keep"
-    ],
-    "created_at": "2021-08-25T16:14:52Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "Fully commit to the goreleaser model",
-    "url": "https://github.com/kubereboot/kured/issues/1225",
-    "labels": [
-      "help wanted",
-      "github_actions",
-      "testing",
-      "build",
-      "keep"
-    ],
-    "created_at": "2025-10-05T08:26:09Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "Scan for security issues in latest stable release",
-    "url": "https://github.com/kubereboot/kured/issues/1087",
-    "labels": [
-      "help wanted",
-      "keep",
-      "security"
-    ],
-    "created_at": "2025-02-25T20:14:35Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "MS Teams notifications are currently broken with new message format",
-    "url": "https://github.com/kubereboot/kured/issues/1024",
-    "labels": [
-      "help wanted",
-      "FEATURE-notifications",
-      "keep",
-      "decision",
-      "not-bugged",
-      "FEATURE-v2"
-    ],
-    "created_at": "2024-11-11T11:13:06Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "Team Kured is looking for help!",
-    "url": "https://github.com/kubereboot/kured/issues/802",
-    "labels": [
-      "help wanted",
-      "keep",
-      "community"
-    ],
-    "created_at": "2023-07-26T10:04:08Z"
-  },
-  {
-    "repo": "kubereboot/kured",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
-    "ai_related": false,
-    "title": "add option (timeout) to switch from drain to drain with disable-eviction",
-    "url": "https://github.com/kubereboot/kured/issues/303",
-    "labels": [
-      "help wanted",
-      "keep",
-      "FEATURE-v2"
-    ],
-    "created_at": "2021-02-09T15:24:19Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "klusterlet operator: make the hub kubeconfig check period configurable",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1826",
-    "labels": [
-      "enhancement",
-      "good first issue",
-      "help wanted"
-    ],
-    "created_at": "2026-11-16T06:53:49Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "ClusterManager: allow customizing the generated gRPC LoadBalancer Service",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1809",
-    "labels": [
-      "enhancement",
-      "good first issue",
-      "help wanted"
-    ],
-    "created_at": "2026-11-05T03:08:32Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "gRPC server stops serving subscribers while /healthz stays healthy; only a restart recovers",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1808",
-    "labels": [
-      "bug",
-      "good first issue",
-      "help wanted"
-    ],
-    "created_at": "2026-11-05T03:08:31Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "AppliedManifestWork eviction cannot distinguish hub-deleted ManifestWork from not-yet-replayed local store (cloudevents driver)",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1786",
-    "labels": [
-      "bug",
-      "good first issue",
-      "help wanted"
-    ],
-    "created_at": "2026-10-29T13:08:00Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "gRPC work agent leaves same-name recreated ManifestWork unapplied until restart (suspected cache race)",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1757",
-    "labels": [
-      "bug",
-      "good first issue",
-      "help wanted"
-    ],
-    "created_at": "2026-10-19T08:10:04Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "Document and test a hub backup-and-restore runbook",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1735",
-    "labels": [
-      "good first issue",
-      "help wanted"
-    ],
-    "created_at": "2026-10-06T23:30:15Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "Publish measured per-cluster CPU and memory at representative fleet sizes",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1734",
-    "labels": [
-      "good first issue",
-      "help wanted"
-    ],
-    "created_at": "2026-10-06T23:30:13Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "Export named Prometheus metrics for cluster availability and ManifestWork success",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1733",
-    "labels": [
-      "good first issue",
-      "help wanted"
-    ],
-    "created_at": "2026-10-06T23:30:12Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "🐛 gRPC registration mode: hub server-CA rotation never propagates to spokes — join-time caData is static",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1849",
-    "labels": [
-      "bug",
-      "help wanted"
-    ],
-    "created_at": "2026-11-27T06:48:13Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "ManifestWorkReplicaSet: status reports stale or premature results across generations",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1768",
-    "labels": [
-      "bug",
-      "help wanted"
-    ],
-    "created_at": "2026-10-21T22:56:32Z"
-  },
-  {
-    "repo": "open-cluster-management-io/ocm",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
-    "ai_related": false,
-    "title": "Add `azure` registration driver: AKS-native authentication via Azure AD (Environment / Managed Identity / Workload Identity Federation)",
-    "url": "https://github.com/open-cluster-management-io/ocm/issues/1676",
-    "labels": [
-      "help wanted"
-    ],
-    "created_at": "2026-09-04T11:14:36Z"
-  },
-  {
-    "repo": "openfunction/openfunction",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Cloud Native Function-as-a-Service Platform (CNCF Sandbox Project)",
-    "ai_related": false,
-    "title": "When the function is published, there will be a brief service unavailability",
-    "url": "https://github.com/OpenFunction/OpenFunction/issues/504",
-    "labels": [
-      "bug",
-      "good first issue"
-    ],
-    "created_at": "2023-10-25T07:48:03Z"
-  },
-  {
-    "repo": "openfunction/openfunction",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Cloud Native Function-as-a-Service Platform (CNCF Sandbox Project)",
-    "ai_related": false,
-    "title": "Using EventBus to build EventSource according to the official documentation causes openfunction-controller-manager to exit with an exception.",
-    "url": "https://github.com/OpenFunction/OpenFunction/issues/267",
-    "labels": [
-      "bug",
-      "good first issue"
-    ],
-    "created_at": "2022-04-13T02:45:52Z"
-  },
-  {
-    "repo": "openfunction/openfunction",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Cloud Native Function-as-a-Service Platform (CNCF Sandbox Project)",
-    "ai_related": false,
-    "title": "Compatibility with the latest version of all dependencies",
-    "url": "https://github.com/OpenFunction/OpenFunction/issues/260",
-    "labels": [
-      "enhancement",
-      "good first issue",
-      "priority/high"
-    ],
-    "created_at": "2022-03-29T05:29:27Z"
   },
   {
     "repo": "volcano-sh/volcano",
@@ -30924,23 +29954,6 @@
     "created_at": "2021-02-02T20:05:09Z"
   },
   {
-    "repo": "oras-project/oras",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Application Definition & Image Build",
-    "description": "ORAS is the tool for working with OCI Artifacts",
-    "ai_related": false,
-    "title": "feat: allow configuring TLS key exchanges (ML-KEM-1024 / CNSA 2.0)",
-    "url": "https://github.com/oras-project/oras/issues/2481",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "go"
-    ],
-    "created_at": "2026-12-03T21:00:29Z"
-  },
-  {
     "repo": "podman-desktop/podman-desktop",
     "tier": "Sandbox",
     "lang": "TypeScript",
@@ -32393,15 +31406,14 @@
     "subcategory": "Continuous Integration & Delivery",
     "description": "Kubernetes-native tools to run workflows, manage clusters, and do GitOps right.",
     "ai_related": false,
-    "title": "Syncing should have a terminate button under more",
-    "url": "https://github.com/argoproj/argo-cd/issues/5959",
+    "title": "Support context switch for argocd-util",
+    "url": "https://github.com/argoproj/argo-cd/issues/5912",
     "labels": [
-      "bug",
+      "enhancement",
       "good first issue",
-      "component:ui",
       "group:hacktoberfest-2023"
     ],
-    "created_at": "2021-04-04T02:58:48Z"
+    "created_at": "2021-03-30T13:10:39Z"
   },
   {
     "repo": "argoproj/argo-cd",
@@ -32411,14 +31423,16 @@
     "subcategory": "Continuous Integration & Delivery",
     "description": "Kubernetes-native tools to run workflows, manage clusters, and do GitOps right.",
     "ai_related": false,
-    "title": "Support context switch for argocd-util",
-    "url": "https://github.com/argoproj/argo-cd/issues/5912",
+    "title": "Preserve application search bar content",
+    "url": "https://github.com/argoproj/argo-cd/issues/5655",
     "labels": [
       "enhancement",
       "good first issue",
+      "type:usability",
+      "component:ui",
       "group:hacktoberfest-2023"
     ],
-    "created_at": "2021-03-30T13:10:39Z"
+    "created_at": "2021-03-02T18:41:39Z"
   },
   {
     "repo": "fluxcd/flux2",
@@ -36353,24 +35367,6 @@
     "created_at": "2026-05-22T16:24:08Z"
   },
   {
-    "repo": "kubernetes-sigs/headlamp",
-    "tier": "Sandbox",
-    "lang": "TypeScript",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Extensible open source multi-cluster Kubernetes user interface",
-    "ai_related": false,
-    "title": "WIP: Add Devices sidebar section for Dynamic Resource Allocation APIs",
-    "url": "https://github.com/kubernetes-sigs/headlamp/issues/4831",
-    "labels": [
-      "kind/feature",
-      "help wanted",
-      "frontend",
-      "lfx"
-    ],
-    "created_at": "2026-03-05T18:39:21Z"
-  },
-  {
     "repo": "holmesgpt/holmesgpt",
     "tier": "Sandbox",
     "lang": "Python",
@@ -37157,6 +36153,70 @@
     "subcategory": "Observability",
     "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
     "ai_related": false,
+    "title": "[Feature]: ClickHouse GetTraces should look up the time bounds of a trace when the caller gives none",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10518",
+    "labels": [
+      "help wanted",
+      "storage/clickhouse"
+    ],
+    "created_at": "2026-12-16T03:00:13Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
+    "title": "[Feature]: ClickHouse reader should let ClickHouse skip the shards that cannot hold a trace ID",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10517",
+    "labels": [
+      "help wanted",
+      "storage/clickhouse"
+    ],
+    "created_at": "2026-12-16T02:51:47Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
+    "title": "[Bug]: remote-storage drops in-flight span writes on shutdown",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10453",
+    "labels": [
+      "bug",
+      "help wanted"
+    ],
+    "created_at": "2026-12-12T17:18:25Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
+    "title": "[Bug]es-index-cleaner deletes all indices when NUM_OF_DAYS is very large",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10452",
+    "labels": [
+      "bug",
+      "help wanted"
+    ],
+    "created_at": "2026-12-12T16:50:05Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
     "title": "[Bug]: ClickHouse structured error filters ignore the status-derived error convention",
     "url": "https://github.com/jaegertracing/jaeger/issues/10444",
     "labels": [
@@ -37221,22 +36281,6 @@
     "subcategory": "Observability",
     "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
     "ai_related": false,
-    "title": "[Bug]: File sampling strategy provider panics on null entries in service_strategies / operation_strategies",
-    "url": "https://github.com/jaegertracing/jaeger/issues/10404",
-    "labels": [
-      "bug",
-      "help wanted"
-    ],
-    "created_at": "2026-12-09T06:40:18Z"
-  },
-  {
-    "repo": "jaegertracing/jaeger",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-    "ai_related": false,
     "title": "[Bug]: get_trace_topology's default 20-span cap drops the spans the built-in skills need",
     "url": "https://github.com/jaegertracing/jaeger/issues/10402",
     "labels": [
@@ -37284,28 +36328,13 @@
     "subcategory": "Observability",
     "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
     "ai_related": false,
-    "title": "[Bug]: Reject bool values in to_utc and to_duration in  sdk\\python\\src\\jaeger_query\\_time.py",
-    "url": "https://github.com/jaegertracing/jaeger/issues/10387",
+    "title": "[Bug]: tracegen -debug does not force sampling",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10386",
     "labels": [
       "bug",
       "help wanted"
     ],
-    "created_at": "2026-12-08T09:30:40Z"
-  },
-  {
-    "repo": "jaegertracing/jaeger",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-    "ai_related": false,
-    "title": "[Bug]: api_v3 gRPC GetTrace returns codes.Unknown for a malformed trace ID instead of InvalidArgument",
-    "url": "https://github.com/jaegertracing/jaeger/issues/10366",
-    "labels": [
-      "help wanted"
-    ],
-    "created_at": "2026-12-06T18:25:38Z"
+    "created_at": "2026-12-08T08:13:37Z"
   },
   {
     "repo": "jaegertracing/jaeger",
@@ -37322,6 +36351,22 @@
       "help wanted"
     ],
     "created_at": "2026-12-06T15:43:11Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
+    "title": "[Bug]: Unknown tool names fill the MCP metrics and push real tools into the overflow series",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10310",
+    "labels": [
+      "bug",
+      "help wanted"
+    ],
+    "created_at": "2026-11-28T13:58:58Z"
   },
   {
     "repo": "jaegertracing/jaeger",
@@ -37454,6 +36499,22 @@
     "subcategory": "Observability",
     "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
     "ai_related": false,
+    "title": "[skills] error-root-cause names a root cause for traces whose errors were retried and the request succeeded",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10123",
+    "labels": [
+      "bug",
+      "help wanted"
+    ],
+    "created_at": "2026-11-10T12:52:35Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
     "title": "Return durations from the MCP tools as strings, matching their inputs",
     "url": "https://github.com/jaegertracing/jaeger/issues/10076",
     "labels": [
@@ -37539,53 +36600,6 @@
       "help wanted"
     ],
     "created_at": "2026-10-06T16:31:35Z"
-  },
-  {
-    "repo": "jaegertracing/jaeger",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-    "ai_related": false,
-    "title": "[Feature]: Support pagination in query APIs",
-    "url": "https://github.com/jaegertracing/jaeger/issues/9631",
-    "labels": [
-      "enhancement",
-      "help wanted"
-    ],
-    "created_at": "2026-09-23T16:55:31Z"
-  },
-  {
-    "repo": "jaegertracing/jaeger",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-    "ai_related": false,
-    "title": "Reimplement jaeger-anonymizer on OTLP",
-    "url": "https://github.com/jaegertracing/jaeger/issues/9619",
-    "labels": [
-      "enhancement",
-      "help wanted"
-    ],
-    "created_at": "2026-09-22T23:47:17Z"
-  },
-  {
-    "repo": "jaegertracing/jaeger",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-    "ai_related": false,
-    "title": "Structured filter refuses portable case classes, which RFC 0005 §5.3 does not",
-    "url": "https://github.com/jaegertracing/jaeger/issues/9483",
-    "labels": [
-      "help wanted"
-    ],
-    "created_at": "2026-09-04T11:02:14Z"
   },
   {
     "repo": "k8sgpt-ai/k8sgpt",
@@ -40171,29 +39185,8 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 Knuckle Overview cannot read Claude subscription usage",
-    "url": "https://github.com/hivecommons/hive/issues/23923",
-    "labels": [
-      "bug",
-      "good first issue",
-      "help wanted",
-      "kind/bug",
-      "stage/010-actionable",
-      "hive/partially-addressed",
-      "v6"
-    ],
-    "created_at": "2026-12-14T18:05:55Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 terminating pod accepts contributor relays after its shutdown drain, so every upgrade bounces relays twice",
-    "url": "https://github.com/hivecommons/hive/issues/24088",
+    "title": "🐛 caveman hook goes missing again at every relaunch of the same agents; the per-launch repair does not stick",
+    "url": "https://github.com/hivecommons/hive/issues/24347",
     "labels": [
       "bug",
       "help wanted",
@@ -40202,7 +39195,7 @@
       "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-15T12:51:15Z"
+    "created_at": "2026-12-16T06:50:57Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40212,8 +39205,82 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 audit hash chain breaks on every hosted-spoke rollout: surge pods reuse seq numbers and spill merge copies rows unsealed",
-    "url": "https://github.com/hivecommons/hive/issues/24087",
+    "title": "[shared-ci] mutation failing across hivecommons/hive",
+    "url": "https://github.com/hivecommons/hive/issues/24333",
+    "labels": [
+      "help wanted",
+      "kind/bug",
+      "agent/ci-maintainer",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "origin/governor"
+    ],
+    "created_at": "2026-12-16T05:04:13Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "Contributor model request: DeepSeek-V4.1-Flash-1214",
+    "url": "https://github.com/hivecommons/hive/issues/24329",
+    "labels": [
+      "help wanted",
+      "needs-triage",
+      "stage/015-triage-needed"
+    ],
+    "created_at": "2026-12-16T04:27:53Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[dedupe] triage: duplicate and overlapping open issues/PRs to consolidate",
+    "url": "https://github.com/hivecommons/hive/issues/24327",
+    "labels": [
+      "help wanted",
+      "agent/dedupe",
+      "triage/advisory"
+    ],
+    "created_at": "2026-12-16T03:35:17Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "✨ Contributor TUI: set up and run several relays per hive, each with its own backend, model and effort",
+    "url": "https://github.com/hivecommons/hive/issues/24315",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "kind/feature",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-16T02:17:06Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 Model rankings count every PR-less run as \"shipped nothing\" (even no-work-needed and needs-decision) and never count rework runs",
+    "url": "https://github.com/hivecommons/hive/issues/24302",
     "labels": [
       "bug",
       "help wanted",
@@ -40222,7 +39289,7 @@
       "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-15T12:48:15Z"
+    "created_at": "2026-12-16T01:41:56Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40232,97 +39299,8 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 fix-pr dispatch released as orphaned while still being sent, so one PR runs on several relay lanes at once",
-    "url": "https://github.com/hivecommons/hive/issues/24085",
-    "labels": [
-      "bug",
-      "help wanted",
-      "kind/bug",
-      "stage/010-actionable",
-      "v6"
-    ],
-    "created_at": "2026-12-15T12:43:13Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 Reopening an issue does not clear contributor completion cooldown",
-    "url": "https://github.com/hivecommons/hive/issues/24084",
-    "labels": [
-      "bug",
-      "help wanted",
-      "kind/bug",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-15T12:37:00Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[selfreport] unclassified_error_repeated: discord webhook send returned status",
-    "url": "https://github.com/hivecommons/hive/issues/24081",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-15T12:14:37Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[selfreport] unclassified_error_repeated: legacy decision label: listing open carriers failed",
-    "url": "https://github.com/hivecommons/hive/issues/24079",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-15T11:39:18Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[selfreport] unclassified_error_repeated: issue stage labels: merged full-fix PR issue close failed",
-    "url": "https://github.com/hivecommons/hive/issues/24062",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-15T05:03:57Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 Model rankings still split one model into several rows by spelling (trailing dot, quantization suffixes)",
-    "url": "https://github.com/hivecommons/hive/issues/24041",
+    "title": "🐛 Model rankings split one model into many near-identical rows; rank by model only",
+    "url": "https://github.com/hivecommons/hive/issues/24297",
     "labels": [
       "bug",
       "help wanted",
@@ -40331,7 +39309,7 @@
       "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-15T03:28:32Z"
+    "created_at": "2026-12-16T01:34:08Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40341,17 +39319,34 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 Model rankings: every PR's difficulty is \"unknown\" on knuckle, so the difficulty adjustment does nothing",
-    "url": "https://github.com/hivecommons/hive/issues/24040",
+    "title": "RFC: make issue-fold events auditable (decomposer/consolidator exercise)",
+    "url": "https://github.com/hivecommons/hive/issues/24287",
     "labels": [
-      "bug",
       "help wanted",
-      "kind/bug",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-12-16T01:16:18Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "✨ contribute: don't show contributors a raw regex when no readable model names are set",
+    "url": "https://github.com/hivecommons/hive/issues/24277",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "kind/feature",
       "stage/040-covered-by-pr",
       "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-15T03:28:30Z"
+    "created_at": "2026-12-16T00:46:55Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40361,16 +39356,32 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🤖 v7-sync resolver should bump the crux pin itself when v6 adds crux API",
-    "url": "https://github.com/hivecommons/hive/issues/24038",
+    "title": "[selfreport] data_disk_pressure: audit log write failed",
+    "url": "https://github.com/hivecommons/hive/issues/24200",
     "labels": [
       "help wanted",
-      "triage/accepted",
+      "stage/010-actionable"
+    ],
+    "created_at": "2026-12-15T18:59:25Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "✨ enhancement: Activity monitor: every \"Needs human\" row says why, what to do, and whether it happens in Hive or on GitHub",
+    "url": "https://github.com/hivecommons/hive/issues/24141",
+    "labels": [
+      "enhancement",
+      "help wanted",
       "hive/verified-open",
       "stage/010-actionable",
       "hive/partially-addressed"
     ],
-    "created_at": "2026-12-15T03:16:43Z"
+    "created_at": "2026-12-15T15:49:10Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40380,34 +39391,13 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[spektacular] RFC: Close pull requests from unapproved authors, per repository (v6)",
-    "url": "https://github.com/hivecommons/hive/issues/23935",
+    "title": "📝 RFC: rossoctl components as opt-in runtime backends behind crux.Runtime",
+    "url": "https://github.com/hivecommons/hive/issues/24095",
     "labels": [
       "help wanted",
-      "hive/partially-addressed",
-      "hive/claimed-by-human",
-      "stage/018-open-for-discussion",
-      "origin/dashboard",
-      "v6"
+      "hold"
     ],
-    "created_at": "2026-12-14T19:02:41Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[selfreport] unclassified_error_repeated: close-on-merge: could not read merged PR",
-    "url": "https://github.com/hivecommons/hive/issues/23931",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-14T18:38:27Z"
+    "created_at": "2026-12-15T14:27:16Z"
   },
   {
     "repo": "hivecommons/hive",
