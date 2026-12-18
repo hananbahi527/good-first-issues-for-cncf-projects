@@ -902,6 +902,21 @@
     "subcategory": "Automation & Configuration",
     "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
     "ai_related": true,
+    "title": "Improve the prompt suggestions review UX for agent owners",
+    "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3670",
+    "labels": [
+      "good first issue"
+    ],
+    "created_at": "2026-12-18T05:38:24Z"
+  },
+  {
+    "repo": "caipe-io/ai-platform-engineering",
+    "tier": "Sandbox",
+    "lang": "TypeScript",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
+    "ai_related": true,
     "title": "[Feature]: Add Webex feedback cards, native reaction handling and Langfuse scoring",
     "url": "https://github.com/caipe-io/ai-platform-engineering/issues/3664",
     "labels": [
@@ -1351,25 +1366,6 @@
       "0.5.x"
     ],
     "created_at": "2026-06-22T10:38:24Z"
-  },
-  {
-    "repo": "caipe-io/ai-platform-engineering",
-    "tier": "Sandbox",
-    "lang": "TypeScript",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "CAIPE is a self-hosted, open-source AI agent platform that provides a shared control plane for building, governing, and operating agents and workflows across cloud-native engineering systems.",
-    "ai_related": true,
-    "title": "Stale channel diagnostics error remains after URL/config is fixed",
-    "url": "https://github.com/caipe-io/ai-platform-engineering/issues/1912",
-    "labels": [
-      "bug",
-      "good first issue",
-      "P2",
-      "area/ui-admin",
-      "0.5.x"
-    ],
-    "created_at": "2026-06-18T12:24:16Z"
   },
   {
     "repo": "cloud-custodian/cloud-custodian",
@@ -3123,24 +3119,6 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
-    "title": "[Docs] fix spelling typos in contributing to Meshery Cli reference",
-    "url": "https://github.com/meshery/meshery/issues/25497",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-12-12T06:33:21Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
     "title": "[ci][mesheryctl] model search e2e test",
     "url": "https://github.com/meshery/meshery/issues/25485",
     "labels": [
@@ -3479,6 +3457,24 @@
       "area/devops"
     ],
     "created_at": "2026-10-16T13:00:46Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "[Docs] Right-side Table of Contents lacks scrollspy highlighting and auto-scroll for active sections",
+    "url": "https://github.com/meshery/meshery/issues/22393",
+    "labels": [
+      "help wanted",
+      "area/docs",
+      "language/markdown",
+      "framework/hugo"
+    ],
+    "created_at": "2026-10-15T21:30:18Z"
   },
   {
     "repo": "metal3-io/baremetal-operator",
@@ -5992,23 +5988,6 @@
     "created_at": "2021-06-10T08:17:40Z"
   },
   {
-    "repo": "falcosecurity/falco",
-    "tier": "Graduated",
-    "lang": "C++",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Falco, the cloud-native runtime security project, is the de facto Kubernetes threat detection engine",
-    "ai_related": false,
-    "title": "Support Falco running with sandboxed runtimes",
-    "url": "https://github.com/falcosecurity/falco/issues/1413",
-    "labels": [
-      "help wanted",
-      "kind/feature",
-      "lifecycle/rotten"
-    ],
-    "created_at": "2020-09-24T17:07:48Z"
-  },
-  {
     "repo": "in-toto/in-toto",
     "tier": "Graduated",
     "lang": "Python",
@@ -8474,7 +8453,6 @@
     "labels": [
       "help wanted",
       "feature-request",
-      "inactive",
       "runtime"
     ],
     "created_at": "2022-04-19T13:22:30Z"
@@ -24360,6 +24338,25 @@
     "subcategory": "Database",
     "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
     "ai_related": false,
+    "title": "UI: Create button shows a downward arrow for a right-side provider drawer",
+    "url": "https://github.com/openeverest/openeverest/issues/3980",
+    "labels": [
+      "bug",
+      "good first issue",
+      "ui",
+      "v2",
+      "triage/accepted"
+    ],
+    "created_at": "2026-12-18T10:28:03Z"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "tier": "Sandbox",
+    "lang": "TypeScript",
+    "category": "App Definition and Development",
+    "subcategory": "Database",
+    "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
+    "ai_related": false,
     "title": "Required <SelectInput> fields render without the required (*) marker",
     "url": "https://github.com/openeverest/openeverest/issues/2844",
     "labels": [
@@ -32463,7 +32460,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Upgrade agent-sandbox module to kubernetes-sigs/agent-sandbox from `v0.4.6` to `v1.0.14`",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5871",
+    "url": "https://github.com/openriti-platform/openriti/issues/5871",
     "labels": [
       "good first issue",
       "Type/Improvement"
@@ -32479,7 +32476,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "RenderedRelease deletion gets stuck when the cluster agent can't list a kind in spec.resources",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5856",
+    "url": "https://github.com/openriti-platform/openriti/issues/5856",
     "labels": [
       "good first issue",
       "Type/Bug",
@@ -32496,7 +32493,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Allow extra listeners on the control-plane and data-plane Gateways",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5811",
+    "url": "https://github.com/openriti-platform/openriti/issues/5811",
     "labels": [
       "good first issue",
       "Type/Improvement",
@@ -32513,7 +32510,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "SRE agent: whole RCA report is dropped when one log line has an unrecognized level",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5809",
+    "url": "https://github.com/openriti-platform/openriti/issues/5809",
     "labels": [
       "good first issue",
       "Type/Improvement",
@@ -32530,7 +32527,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "OpenObserve module: span identity columns don't match logs and metrics",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5800",
+    "url": "https://github.com/openriti-platform/openriti/issues/5800",
     "labels": [
       "good first issue",
       "Type/Improvement",
@@ -32547,7 +32544,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Release branches reference latest-dev images: openchoreo-cli in generate-workload templates and the remote agent in k3d values",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5737",
+    "url": "https://github.com/openriti-platform/openriti/issues/5737",
     "labels": [
       "good first issue",
       "Type/Bug",
@@ -32564,7 +32561,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Control plane chart: backstage.auth.redirectUrls and security.authServerBaseUrl are not used by any template",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5736",
+    "url": "https://github.com/openriti-platform/openriti/issues/5736",
     "labels": [
       "good first issue",
       "Type/Bug",
@@ -32581,7 +32578,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Trait patch add on a filter or wildcard path puts later elements one position too early",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5720",
+    "url": "https://github.com/openriti-platform/openriti/issues/5720",
     "labels": [
       "good first issue",
       "Type/Bug",
@@ -32598,7 +32595,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "occ login has no refresh tokens without offline_access and Entra ID needs the scope on the code exchange",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5321",
+    "url": "https://github.com/openriti-platform/openriti/issues/5321",
     "labels": [
       "good first issue",
       "Type/Improvement",
@@ -32615,7 +32612,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Helm: prevent duplicate pod label keys across deployments",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5206",
+    "url": "https://github.com/openriti-platform/openriti/issues/5206",
     "labels": [
       "good first issue",
       "Type/Improvement",
@@ -32632,7 +32629,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "openchoreo-api: authorize Component and Resource updates against the stored object",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5197",
+    "url": "https://github.com/openriti-platform/openriti/issues/5197",
     "labels": [
       "good first issue",
       "Type/Improvement"
@@ -32648,7 +32645,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Change how the trace start time is displayed in the console",
-    "url": "https://github.com/openchoreo/openchoreo/issues/5177",
+    "url": "https://github.com/openriti-platform/openriti/issues/5177",
     "labels": [
       "good first issue",
       "Type/Improvement"
@@ -32664,7 +32661,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Allow disabling the authz bootstrap hook while keeping authz enabled",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4910",
+    "url": "https://github.com/openriti-platform/openriti/issues/4910",
     "labels": [
       "good first issue",
       "Type/Improvement"
@@ -32680,7 +32677,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "When workload is not present (build not run yet), UX in portal needs fixes",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4779",
+    "url": "https://github.com/openriti-platform/openriti/issues/4779",
     "labels": [
       "good first issue",
       "Type/Bug"
@@ -32696,7 +32693,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Remove /git-secret API resources from API Server",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4592",
+    "url": "https://github.com/openriti-platform/openriti/issues/4592",
     "labels": [
       "good first issue",
       "Type/Task"
@@ -32712,7 +32709,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Add workflow and observability planes to the kiac installer",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4455",
+    "url": "https://github.com/openriti-platform/openriti/issues/4455",
     "labels": [
       "good first issue",
       "reportedBy/community"
@@ -32728,7 +32725,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Initial build is not triggered automatically on component creation",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4409",
+    "url": "https://github.com/openriti-platform/openriti/issues/4409",
     "labels": [
       "good first issue",
       "Type/Improvement",
@@ -32745,7 +32742,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Add build deletion support to the Backstage",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4154",
+    "url": "https://github.com/openriti-platform/openriti/issues/4154",
     "labels": [
       "good first issue",
       "Type/Improvement"
@@ -32761,7 +32758,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Stitch multi-line stack traces into a single log event in observability-logs-aws-cloudwatch module",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4151",
+    "url": "https://github.com/openriti-platform/openriti/issues/4151",
     "labels": [
       "good first issue",
       "Type/Task"
@@ -32777,7 +32774,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Stitch multi-line stack traces into a single log event in observability-logs-openobserve module",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4150",
+    "url": "https://github.com/openriti-platform/openriti/issues/4150",
     "labels": [
       "good first issue",
       "Type/Task"
@@ -32793,7 +32790,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Stitch multi-line stack traces into a single log event in observability-logs-opensearch module",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4149",
+    "url": "https://github.com/openriti-platform/openriti/issues/4149",
     "labels": [
       "good first issue",
       "Type/Task"
@@ -32809,7 +32806,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Filter logs by container name for multi-container components",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4106",
+    "url": "https://github.com/openriti-platform/openriti/issues/4106",
     "labels": [
       "good first issue",
       "Type/Improvement"
@@ -32825,7 +32822,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Component build stuck in Pending state after deleting the referenced custom cluster workflow",
-    "url": "https://github.com/openchoreo/openchoreo/issues/4064",
+    "url": "https://github.com/openriti-platform/openriti/issues/4064",
     "labels": [
       "good first issue",
       "Type/Bug",
@@ -32842,7 +32839,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Review namespace deletion is fully tested and add/update tests",
-    "url": "https://github.com/openchoreo/openchoreo/issues/3931",
+    "url": "https://github.com/openriti-platform/openriti/issues/3931",
     "labels": [
       "good first issue",
       "Type/Task"
@@ -32858,7 +32855,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Add SonarQube integration to entity pages",
-    "url": "https://github.com/openchoreo/openchoreo/issues/3935",
+    "url": "https://github.com/openriti-platform/openriti/issues/3935",
     "labels": [
       "good first issue",
       "reportedBy/community"
@@ -32874,7 +32871,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Reduce About and Relations card height on entity overview pages",
-    "url": "https://github.com/openchoreo/openchoreo/issues/3906",
+    "url": "https://github.com/openriti-platform/openriti/issues/3906",
     "labels": [
       "good first issue",
       "Type/Improvement",
@@ -32891,7 +32888,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Upgrade docs don't cover updating the build workflow templates",
-    "url": "https://github.com/openchoreo/openchoreo/issues/3659",
+    "url": "https://github.com/openriti-platform/openriti/issues/3659",
     "labels": [
       "good first issue"
     ],
@@ -32906,7 +32903,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Disable OpenObserve access logs to reduce log noise",
-    "url": "https://github.com/openchoreo/openchoreo/issues/3444",
+    "url": "https://github.com/openriti-platform/openriti/issues/3444",
     "labels": [
       "good first issue",
       "Type/Improvement"
@@ -32922,7 +32919,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Show events and spec for rendered releases on release details page",
-    "url": "https://github.com/openchoreo/openchoreo/issues/3443",
+    "url": "https://github.com/openriti-platform/openriti/issues/3443",
     "labels": [
       "good first issue"
     ],
@@ -32937,7 +32934,7 @@
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
     "title": "Users are not given a clear error in UI about failing workflow",
-    "url": "https://github.com/openchoreo/openchoreo/issues/3017",
+    "url": "https://github.com/openriti-platform/openriti/issues/3017",
     "labels": [
       "good first issue",
       "Type/Task"
@@ -40139,6 +40136,46 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
+    "title": "✨ Spoke tunnel: per-hive bandwidth limits at the hub",
+    "url": "https://github.com/hivecommons/hive/issues/25115",
+    "labels": [
+      "enhancement",
+      "good first issue",
+      "help wanted",
+      "kind/feature",
+      "stage/010-actionable",
+      "v6"
+    ],
+    "created_at": "2026-12-18T11:05:52Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "✨ Spoke tunnel: advertise the hub-routed contribute URL, dashboard link and sign-in handoff",
+    "url": "https://github.com/hivecommons/hive/issues/25114",
+    "labels": [
+      "enhancement",
+      "good first issue",
+      "help wanted",
+      "kind/feature",
+      "stage/010-actionable",
+      "v6"
+    ],
+    "created_at": "2026-12-18T11:05:50Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
     "title": "🌱 backend: promote IBM Bob from T3 to T2",
     "url": "https://github.com/hivecommons/hive/issues/24445",
     "labels": [
@@ -40163,16 +40200,17 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[scanner] 📖 docs: document /api/acmm/issues and view=criteria in packs-and-acmm.md",
-    "url": "https://github.com/hivecommons/hive/issues/25076",
+    "title": "✨ Publish Copilot quota readings for standalone contributor relays: wire the existing CopilotProber into the publisher",
+    "url": "https://github.com/hivecommons/hive/issues/25129",
     "labels": [
-      "documentation",
+      "enhancement",
       "help wanted",
-      "agent/scanner",
-      "hive/claimed-by-scanner",
-      "stage/020-claimed"
+      "kind/feature",
+      "stage/020-claimed",
+      "hive/claimed-by-human",
+      "v6"
     ],
-    "created_at": "2026-12-18T03:37:25Z"
+    "created_at": "2026-12-18T12:23:51Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40182,16 +40220,17 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[scanner] 🐛 ACMM gap-issue preview: respect the GitHub API budget (acmmBudgetDeferral)",
-    "url": "https://github.com/hivecommons/hive/issues/25075",
+    "title": "🐛 Copilot relays are held as quota_unmeasurable with no Copilot-specific explanation: name the missing reader and the ways out",
+    "url": "https://github.com/hivecommons/hive/issues/25126",
     "labels": [
       "bug",
       "help wanted",
-      "agent/scanner",
-      "hive/claimed-by-scanner",
-      "stage/020-claimed"
+      "kind/bug",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "v6"
     ],
-    "created_at": "2026-12-18T03:37:14Z"
+    "created_at": "2026-12-18T12:10:03Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40201,16 +40240,56 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[scanner] 🐛 ACMM gap filing: audit a reused issue as reused, not hive.issue_created",
-    "url": "https://github.com/hivecommons/hive/issues/25074",
+    "title": "[Coverage] packages could not be scored (tests failing or no test files)",
+    "url": "https://github.com/hivecommons/hive/issues/25121",
+    "labels": [
+      "help wanted",
+      "kind/bug",
+      "ci-coverage",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-12-18T11:43:49Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "✨ Spoke tunnel: route Ask Hive to tunnelled hives",
+    "url": "https://github.com/hivecommons/hive/issues/25116",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "kind/feature",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-18T11:05:53Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 Contributor relay passes its own secrets (LiteLLM proxy key, hub registration token) to the AI agents it starts",
+    "url": "https://github.com/hivecommons/hive/issues/25110",
     "labels": [
       "bug",
       "help wanted",
-      "agent/scanner",
+      "kind/bug",
       "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
+      "hive/claimed-by-human",
+      "v6"
     ],
-    "created_at": "2026-12-18T03:37:01Z"
+    "created_at": "2026-12-18T10:42:43Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40220,30 +40299,14 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[selfreport] ioscan_classifier_unavailable: ioscan classifier failed open; text passes on unclassified",
-    "url": "https://github.com/hivecommons/hive/issues/25071",
+    "title": "inbox privacy: Knowledge endpoints bypass the per-item privacy filter",
+    "url": "https://github.com/hivecommons/hive/issues/25097",
     "labels": [
       "help wanted",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
+      "hive/claimed-by-scanner",
+      "stage/020-claimed"
     ],
-    "created_at": "2026-12-18T03:20:31Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ [v6] Release adopted or claimed work to the unclaimed fix queue instead of forcing a takeover",
-    "url": "https://github.com/hivecommons/hive/issues/25040",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-12-18T01:29:09Z"
+    "created_at": "2026-12-18T06:21:30Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40263,25 +40326,6 @@
       "v6"
     ],
     "created_at": "2026-12-18T01:25:26Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ Require merger or owner to release a contributor's claim from the dashboard",
-    "url": "https://github.com/hivecommons/hive/issues/25036",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "kind/feature",
-      "stage/010-actionable",
-      "v6"
-    ],
-    "created_at": "2026-12-18T01:21:18Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40330,35 +40374,18 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 Model rankings undercount rework pushes, and one rework run can zero a model's score",
-    "url": "https://github.com/hivecommons/hive/issues/25017",
+    "title": "✨ Option to lend a short-lived push key so a contributor above newcomer can fix a PR they can't push to",
+    "url": "https://github.com/hivecommons/hive/issues/25022",
     "labels": [
-      "bug",
+      "enhancement",
       "help wanted",
-      "kind/bug",
+      "kind/feature",
       "stage/040-covered-by-pr",
+      "hive/partially-addressed",
+      "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-17T23:44:21Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 Rework goes to contributors who can't push to the PR, which uses up its hand-outs and strands it",
-    "url": "https://github.com/hivecommons/hive/issues/25016",
-    "labels": [
-      "bug",
-      "help wanted",
-      "kind/bug",
-      "stage/040-covered-by-pr",
-      "v6"
-    ],
-    "created_at": "2026-12-17T23:44:15Z"
+    "created_at": "2026-12-18T00:14:33Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40372,8 +40399,9 @@
     "url": "https://github.com/hivecommons/hive/issues/24993",
     "labels": [
       "help wanted",
-      "needs-triage",
-      "stage/015-triage-needed"
+      "triage/accepted",
+      "stage/020-claimed",
+      "hive/claimed-by-human"
     ],
     "created_at": "2026-12-17T22:22:19Z"
   },
@@ -40409,7 +40437,9 @@
       "enhancement",
       "help wanted",
       "kind/feature",
-      "stage/040-covered-by-pr",
+      "stage/010-actionable",
+      "hive/partially-addressed",
+      "hive/claimed-by-human",
       "v6"
     ],
     "created_at": "2026-12-17T20:12:27Z"
@@ -40461,7 +40491,7 @@
       "enhancement",
       "help wanted",
       "kind/feature",
-      "stage/020-claimed",
+      "stage/040-covered-by-pr",
       "hive/partially-addressed",
       "hive/claimed-by-human",
       "v6"
@@ -40495,6 +40525,26 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
+    "title": "✨ Admin MCP: read the ACMM evaluation and file its gap issues",
+    "url": "https://github.com/hivecommons/hive/issues/24546",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "kind/feature",
+      "stage/010-actionable",
+      "hive/partially-addressed",
+      "v6"
+    ],
+    "created_at": "2026-12-16T20:06:20Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
     "title": "✨ hivectl: start, stop, pause, drain and hand back a relay without a hive checkout",
     "url": "https://github.com/hivecommons/hive/issues/24535",
     "labels": [
@@ -40509,27 +40559,6 @@
       "hive: churn-triaged"
     ],
     "created_at": "2026-12-16T19:58:15Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ Self-hosted hives behind a tailnet or NAT: an outbound tunnel to the hub so relays, the dashboard link and Ask Hive work",
-    "url": "https://github.com/hivecommons/hive/issues/24407",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "kind/feature",
-      "stage/010-actionable",
-      "hive/partially-addressed",
-      "hive/claimed-by-human",
-      "v6"
-    ],
-    "created_at": "2026-12-16T16:21:08Z"
   },
   {
     "repo": "hivecommons/hive",
