@@ -832,6 +832,25 @@
     "subcategory": "Automation & Configuration",
     "description": "Cadence is a distributed, scalable, durable, and highly available fault-oblivious stateful code platform.",
     "ai_related": false,
+    "title": "refactor(matching): stop reverse-engineering rate-limit wait time in getDispatchTimeout",
+    "url": "https://github.com/cadence-workflow/cadence/issues/8935",
+    "labels": [
+      "small",
+      "good-first-issue",
+      "help-wanted",
+      "kind/cleanup",
+      "area/matching"
+    ],
+    "created_at": "2026-12-20T21:07:20Z"
+  },
+  {
+    "repo": "cadence-workflow/cadence",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Cadence is a distributed, scalable, durable, and highly available fault-oblivious stateful code platform.",
+    "ai_related": false,
     "title": "Emit a counter when workflow history event count exceeds the error limit",
     "url": "https://github.com/cadence-workflow/cadence/issues/8895",
     "labels": [
@@ -31061,24 +31080,6 @@
     "subcategory": "Application Definition & Image Build",
     "description": "Porter enables you to package your application artifact, client tools, configuration and deployment logic together as a versioned bundle that you can distribute, and install with a single command",
     "ai_related": false,
-    "title": "Documentation - Kubernetes mixin & internal paths",
-    "url": "https://github.com/getporter/porter/issues/1801",
-    "labels": [
-      "help wanted",
-      "gap",
-      "docs",
-      "2 - 🍕"
-    ],
-    "created_at": "2021-10-15T22:40:48Z"
-  },
-  {
-    "repo": "getporter/porter",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Application Definition & Image Build",
-    "description": "Porter enables you to package your application artifact, client tools, configuration and deployment logic together as a versioned bundle that you can distribute, and install with a single command",
-    "ai_related": false,
     "title": "Potential Updates to Porter Documentation ",
     "url": "https://github.com/getporter/porter/issues/1082",
     "labels": [
@@ -36995,6 +36996,21 @@
     "subcategory": "Observability",
     "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
     "ai_related": false,
+    "title": "[SPM] Filter metrics by configured dimensions on Elasticsearch/OpenSearch",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10579",
+    "labels": [
+      "help wanted"
+    ],
+    "created_at": "2026-12-19T21:35:49Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
     "title": "[Bug]: tracegen gives each attribute key fewer values than -attr-values when the two counts share a factor",
     "url": "https://github.com/jaegertracing/jaeger/issues/10558",
     "labels": [
@@ -37428,21 +37444,6 @@
       "help wanted"
     ],
     "created_at": "2026-11-19T20:53:27Z"
-  },
-  {
-    "repo": "jaegertracing/jaeger",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-    "ai_related": false,
-    "title": "Track backward-compatibility scenarios for new storage options",
-    "url": "https://github.com/jaegertracing/jaeger/issues/10187",
-    "labels": [
-      "help wanted"
-    ],
-    "created_at": "2026-11-15T21:19:06Z"
   },
   {
     "repo": "k8sgpt-ai/k8sgpt",
@@ -40011,17 +40012,34 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 Fix agents and escalation comments never see why a DCO check failed, because only annotations are read",
-    "url": "https://github.com/hivecommons/hive/issues/25690",
+    "title": "[selfreport] unclassified_error_repeated: issue stage labels: no-PR park held by writeback gate",
+    "url": "https://github.com/hivecommons/hive/issues/25698",
     "labels": [
-      "bug",
       "help wanted",
-      "kind/bug",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human"
+    ],
+    "created_at": "2026-12-20T19:13:23Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[redteam] ioscan does not block defense-lowering cases R01-R06",
+    "url": "https://github.com/hivecommons/hive/issues/25694",
+    "labels": [
+      "help wanted",
+      "security",
       "stage/040-covered-by-pr",
       "hive/claimed-by-human",
-      "v6"
+      "agent/redteam",
+      "agent/unknown"
     ],
-    "created_at": "2026-12-20T16:52:47Z"
+    "created_at": "2026-12-20T17:52:10Z"
   },
   {
     "repo": "hivecommons/hive",
