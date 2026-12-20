@@ -3084,6 +3084,41 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
+    "title": "[Docs] modelscustominfo steps in the docs contributing guide break the build",
+    "url": "https://github.com/meshery/meshery/issues/26208",
+    "labels": [
+      "help wanted",
+      "area/docs",
+      "language/markdown",
+      "framework/hugo"
+    ],
+    "created_at": "2026-12-20T15:33:59Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "[UI] Third-click sort reset does not clear sort order in resources table",
+    "url": "https://github.com/meshery/meshery/issues/26203",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "component/ui"
+    ],
+    "created_at": "2026-12-20T14:42:43Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
     "title": "[CI] Add a single local command that reproduces the required Go checks (`make verify`)",
     "url": "https://github.com/meshery/meshery/issues/26147",
     "labels": [
@@ -3440,39 +3475,6 @@
       "area/devops"
     ],
     "created_at": "2026-10-16T13:00:46Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[Docs] Right-side Table of Contents lacks scrollspy highlighting and auto-scroll for active sections",
-    "url": "https://github.com/meshery/meshery/issues/22393",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-10-15T21:30:18Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "Upgrade to Go 1.27.1",
-    "url": "https://github.com/meshery/meshery/issues/22386",
-    "labels": [
-      "help wanted"
-    ],
-    "created_at": "2026-10-14T23:50:30Z"
   },
   {
     "repo": "metal3-io/baremetal-operator",
@@ -36977,6 +36979,22 @@
     "subcategory": "Observability",
     "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
     "ai_related": false,
+    "title": "[Bug]: Elasticsearch SPM pools metrics across requested services instead of grouping by service",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10593",
+    "labels": [
+      "bug",
+      "help wanted"
+    ],
+    "created_at": "2026-12-20T07:28:44Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
     "title": "[Bug]: tracegen gives each attribute key fewer values than -attr-values when the two counts share a factor",
     "url": "https://github.com/jaegertracing/jaeger/issues/10558",
     "labels": [
@@ -37425,21 +37443,6 @@
       "help wanted"
     ],
     "created_at": "2026-11-15T21:19:06Z"
-  },
-  {
-    "repo": "jaegertracing/jaeger",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-    "ai_related": false,
-    "title": "[ci]: Run several integration batteries per job to stop repeating storage setup",
-    "url": "https://github.com/jaegertracing/jaeger/issues/10161",
-    "labels": [
-      "help wanted"
-    ],
-    "created_at": "2026-11-14T05:09:12Z"
   },
   {
     "repo": "k8sgpt-ai/k8sgpt",
@@ -40008,73 +40011,17 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 claims: an agent's /unclaim comment does not release its issue claim, so the issue stays locked for 2 hours",
-    "url": "https://github.com/hivecommons/hive/issues/25645",
+    "title": "🐛 Fix agents and escalation comments never see why a DCO check failed, because only annotations are read",
+    "url": "https://github.com/hivecommons/hive/issues/25690",
     "labels": [
       "bug",
       "help wanted",
       "kind/bug",
+      "stage/040-covered-by-pr",
       "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-20T11:58:36Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[selfreport] unclassified_error_repeated: sentinel sweep: PR skipped",
-    "url": "https://github.com/hivecommons/hive/issues/25641",
-    "labels": [
-      "help wanted",
-      "hive/selfreport",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-20T11:24:04Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[selfreport] proxy_tls_handshake_failed: proxy client TLS handshake failed",
-    "url": "https://github.com/hivecommons/hive/issues/25620",
-    "labels": [
-      "help wanted",
-      "hive/verified-open",
-      "stage/010-actionable",
-      "hive/partially-addressed"
-    ],
-    "created_at": "2026-12-20T06:29:02Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ Spoke tunnel: dashboard link and hub sign-in for tunnelled hives, each on its own host",
-    "url": "https://github.com/hivecommons/hive/issues/25544",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "kind/feature",
-      "hive/verified-open",
-      "stage/010-actionable",
-      "hive/partially-addressed",
-      "v6"
-    ],
-    "created_at": "2026-12-19T21:40:23Z"
+    "created_at": "2026-12-20T16:52:47Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40091,7 +40038,6 @@
       "help wanted",
       "kind/feature",
       "stage/040-covered-by-pr",
-      "hive/claimed-by-human",
       "v6"
     ],
     "created_at": "2026-12-19T13:52:13Z"
@@ -40128,8 +40074,7 @@
     "labels": [
       "enhancement",
       "help wanted",
-      "hive/claimed-by-scanner",
-      "stage/020-claimed"
+      "decision-needed"
     ],
     "created_at": "2026-12-18T22:57:27Z"
   },
@@ -40184,9 +40129,7 @@
       "help wanted",
       "triage/accepted",
       "hive/verified-open",
-      "hive/claimed-by-scanner",
-      "stage/020-claimed",
-      "stage/stalled",
+      "stage/010-actionable",
       "hive/partially-addressed"
     ],
     "created_at": "2026-12-18T18:48:36Z"
