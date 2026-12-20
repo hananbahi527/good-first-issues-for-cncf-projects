@@ -3084,6 +3084,23 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
+    "title": "[CI] Add a single local command that reproduces the required Go checks (`make verify`)",
+    "url": "https://github.com/meshery/meshery/issues/26147",
+    "labels": [
+      "help wanted",
+      "area/ci",
+      "area/devops"
+    ],
+    "created_at": "2026-12-20T07:11:15Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
     "title": "[ci][mesheryctl] environment list e2e test",
     "url": "https://github.com/meshery/meshery/issues/25905",
     "labels": [
@@ -3456,24 +3473,6 @@
       "help wanted"
     ],
     "created_at": "2026-10-14T23:50:30Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[Docs] Encode Markdown images to WebP at build time",
-    "url": "https://github.com/meshery/meshery/issues/22038",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-09-21T14:38:13Z"
   },
   {
     "repo": "metal3-io/baremetal-operator",
@@ -21666,24 +21665,6 @@
     "created_at": "2017-11-29T16:53:18Z"
   },
   {
-    "repo": "praxis-proxy/praxis",
-    "tier": "Sandbox",
-    "lang": "Rust",
-    "category": "Orchestration & Management",
-    "subcategory": "Service Proxy",
-    "description": "The cloud and AI-native proxy server and framework.",
-    "ai_related": false,
-    "title": "policy: warn when an authenticated credential is forwarded upstream",
-    "url": "https://github.com/praxis-proxy/praxis/issues/1384",
-    "labels": [
-      "enhancement",
-      "good first issue",
-      "triage/accepted",
-      "area/security"
-    ],
-    "created_at": "2026-10-10T14:57:46Z"
-  },
-  {
     "repo": "easegress-io/easegress",
     "tier": "Sandbox",
     "lang": "Go",
@@ -30324,7 +30305,6 @@
     "labels": [
       "kind/enhancement",
       "good-first-issue",
-      "lifecycle/rotten",
       "kind/cleanup"
     ],
     "created_at": "2026-06-28T07:34:01Z"
@@ -40028,50 +40008,16 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[telemetry] docs proof run alpha consolidator twin anchor marker",
-    "url": "https://github.com/hivecommons/hive/issues/25171",
-    "labels": [
-      "good first issue",
-      "help wanted",
-      "stage/010-actionable"
-    ],
-    "created_at": "2026-12-18T14:55:38Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "Forgejo and GitLab merges never reach the merged ledger: the HAM and PR-throughput counters miss them",
-    "url": "https://github.com/hivecommons/hive/issues/25602",
-    "labels": [
-      "help wanted",
-      "stage/040-covered-by-pr"
-    ],
-    "created_at": "2026-12-20T04:31:15Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 A hive PR whose reviewer asked for changes stays at \"fixing\" after the hive pushed the fixes, and the reviewer is never asked to re-review",
-    "url": "https://github.com/hivecommons/hive/issues/25579",
+    "title": "🐛 claims: an agent's /unclaim comment does not release its issue claim, so the issue stays locked for 2 hours",
+    "url": "https://github.com/hivecommons/hive/issues/25645",
     "labels": [
       "bug",
       "help wanted",
       "kind/bug",
-      "stage/040-covered-by-pr",
       "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-20T01:32:51Z"
+    "created_at": "2026-12-20T11:58:36Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40081,17 +40027,15 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "✨ Admin MCP: pause and resume a hive's automatic upgrades",
-    "url": "https://github.com/hivecommons/hive/issues/25557",
+    "title": "[selfreport] unclassified_error_repeated: sentinel sweep: PR skipped",
+    "url": "https://github.com/hivecommons/hive/issues/25641",
     "labels": [
-      "enhancement",
       "help wanted",
-      "kind/feature",
+      "hive/selfreport",
       "stage/040-covered-by-pr",
-      "hive/claimed-by-human",
-      "v6"
+      "hive/claimed-by-human"
     ],
-    "created_at": "2026-12-19T22:03:26Z"
+    "created_at": "2026-12-20T11:24:04Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40101,17 +40045,15 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "✨ Governor: say plainly that pace_offload is advice only",
-    "url": "https://github.com/hivecommons/hive/issues/25552",
+    "title": "[selfreport] proxy_tls_handshake_failed: proxy client TLS handshake failed",
+    "url": "https://github.com/hivecommons/hive/issues/25620",
     "labels": [
-      "enhancement",
       "help wanted",
-      "kind/feature",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human",
-      "v6"
+      "hive/verified-open",
+      "stage/010-actionable",
+      "hive/partially-addressed"
     ],
-    "created_at": "2026-12-19T21:55:49Z"
+    "created_at": "2026-12-20T06:29:02Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40127,30 +40069,12 @@
       "enhancement",
       "help wanted",
       "kind/feature",
-      "decision-needed",
+      "hive/verified-open",
+      "stage/010-actionable",
+      "hive/partially-addressed",
       "v6"
     ],
     "created_at": "2026-12-19T21:40:23Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "Review gate holding 2 green PR(s) across 2 repo(s) and 1 hive(s): review dispatch is disabled",
-    "url": "https://github.com/hivecommons/hive/issues/25484",
-    "labels": [
-      "help wanted",
-      "triage/accepted",
-      "approved-direction",
-      "hive/selfreport",
-      "stage/020-claimed",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-19T16:46:24Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40221,6 +40145,7 @@
     "url": "https://github.com/hivecommons/hive/issues/25283",
     "labels": [
       "help wanted",
+      "hive/verified-open",
       "hive/partially-addressed",
       "stage/018-open-for-discussion"
     ],
@@ -40239,6 +40164,7 @@
     "labels": [
       "help wanted",
       "triage/accepted",
+      "hive/verified-open",
       "stage/010-actionable",
       "hive/partially-addressed"
     ],
@@ -40257,29 +40183,13 @@
     "labels": [
       "help wanted",
       "triage/accepted",
-      "stage/010-actionable",
+      "hive/verified-open",
+      "hive/claimed-by-scanner",
+      "stage/020-claimed",
+      "stage/stalled",
       "hive/partially-addressed"
     ],
     "created_at": "2026-12-18T18:48:36Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[telemetry] docs proof run root two: bundling exercise children anchor",
-    "url": "https://github.com/hivecommons/hive/issues/25173",
-    "labels": [
-      "documentation",
-      "help wanted",
-      "triage/accepted",
-      "agent/guide",
-      "stage/010-actionable"
-    ],
-    "created_at": "2026-12-18T15:04:36Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40300,44 +40210,6 @@
       "v6"
     ],
     "created_at": "2026-12-18T12:46:26Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ Record every model a contributor run used, from the AI tool's own records, instead of the newest transcript's last model",
-    "url": "https://github.com/hivecommons/hive/issues/25038",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "kind/feature",
-      "stage/010-actionable",
-      "v6"
-    ],
-    "created_at": "2026-12-18T01:25:26Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 LiteLLM model lookup fails silently, so nobody can tell why LiteLLM work is still not credited to a model",
-    "url": "https://github.com/hivecommons/hive/issues/25034",
-    "labels": [
-      "bug",
-      "help wanted",
-      "kind/bug",
-      "stage/040-covered-by-pr",
-      "v6"
-    ],
-    "created_at": "2026-12-18T01:16:25Z"
   },
   {
     "repo": "hivecommons/hive",
