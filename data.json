@@ -3103,32 +3103,14 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
-    "title": "[Docs] modelscustominfo steps in the docs contributing guide break the build",
-    "url": "https://github.com/meshery/meshery/issues/26208",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-12-20T15:33:59Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[CI] Add a single local command that reproduces the required Go checks (`make verify`)",
-    "url": "https://github.com/meshery/meshery/issues/26147",
+    "title": "[CI] GraphQL reference check rejects valid deprecation messages containing parentheses",
+    "url": "https://github.com/meshery/meshery/issues/26281",
     "labels": [
       "help wanted",
       "area/ci",
       "area/devops"
     ],
-    "created_at": "2026-12-20T07:11:15Z"
+    "created_at": "2026-12-21T10:08:57Z"
   },
   {
     "repo": "meshery/meshery",
@@ -3495,6 +3477,21 @@
       "framework/hugo"
     ],
     "created_at": "2026-10-15T21:30:18Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "Upgrade to Go 1.27.1",
+    "url": "https://github.com/meshery/meshery/issues/22386",
+    "labels": [
+      "help wanted"
+    ],
+    "created_at": "2026-10-14T23:50:30Z"
   },
   {
     "repo": "metal3-io/baremetal-operator",
@@ -6148,6 +6145,26 @@
     "subcategory": "Security & Compliance",
     "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
     "ai_related": false,
+    "title": "SAML broker returns HTTP 500 for nil email or principal attribute values",
+    "url": "https://github.com/keycloak/keycloak/issues/56486",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "area/identity-brokering",
+      "team/core-iam",
+      "status/auto-bump",
+      "priority/normal"
+    ],
+    "created_at": "2026-12-21T14:46:30Z"
+  },
+  {
+    "repo": "keycloak/keycloak",
+    "tier": "Incubating",
+    "lang": "Java",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+    "ai_related": false,
     "title": "LDAP user listing fails when encountering import errors or duplicate attributes",
     "url": "https://github.com/keycloak/keycloak/issues/56408",
     "labels": [
@@ -6161,6 +6178,27 @@
       "priority/normal"
     ],
     "created_at": "2026-12-17T17:56:42Z"
+  },
+  {
+    "repo": "keycloak/keycloak",
+    "tier": "Incubating",
+    "lang": "Java",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+    "ai_related": false,
+    "title": "[Backport release/26.6] Missing mTLS HoK refresh token certificate binding in StandardTokenExchangeProvider from #53187",
+    "url": "https://github.com/keycloak/keycloak/issues/56394",
+    "labels": [
+      "kind/bug",
+      "area/token-exchange",
+      "help wanted",
+      "priority/low",
+      "status/auto-expire",
+      "status/auto-bump",
+      "team/core-protocols"
+    ],
+    "created_at": "2026-12-17T11:54:01Z"
   },
   {
     "repo": "keycloak/keycloak",
@@ -6244,6 +6282,48 @@
       "area/organizations"
     ],
     "created_at": "2026-12-09T15:16:42Z"
+  },
+  {
+    "repo": "keycloak/keycloak",
+    "tier": "Incubating",
+    "lang": "Java",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+    "ai_related": false,
+    "title": "Secure logout policy is bypassed by POST requests",
+    "url": "https://github.com/keycloak/keycloak/issues/55972",
+    "labels": [
+      "area/oidc",
+      "kind/bug",
+      "help wanted",
+      "status/auto-expire",
+      "status/auto-bump",
+      "priority/normal",
+      "team/core-protocols"
+    ],
+    "created_at": "2026-12-09T06:23:34Z"
+  },
+  {
+    "repo": "keycloak/keycloak",
+    "tier": "Incubating",
+    "lang": "Java",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+    "ai_related": false,
+    "title": "Access token is serialized with two `realm_access` keys when a protocol mapper writes a non-role claim under `realm_access`",
+    "url": "https://github.com/keycloak/keycloak/issues/55968",
+    "labels": [
+      "area/oidc",
+      "kind/bug",
+      "help wanted",
+      "status/auto-expire",
+      "status/auto-bump",
+      "priority/normal",
+      "team/core-protocols"
+    ],
+    "created_at": "2026-12-08T22:54:24Z"
   },
   {
     "repo": "keycloak/keycloak",
@@ -6695,87 +6775,6 @@
       "priority/normal"
     ],
     "created_at": "2026-11-12T20:07:17Z"
-  },
-  {
-    "repo": "keycloak/keycloak",
-    "tier": "Incubating",
-    "lang": "Java",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-    "ai_related": false,
-    "title": "[Keycloak 26.8.2] Admin Console login fails with Invalid parameter: redirect_uri on fresh Windows installation",
-    "url": "https://github.com/keycloak/keycloak/issues/55076",
-    "labels": [
-      "kind/bug",
-      "area/admin/ui",
-      "help wanted",
-      "team/core-shared",
-      "status/auto-expire",
-      "status/auto-bump",
-      "priority/normal",
-      "team/core-protocols"
-    ],
-    "created_at": "2026-11-12T07:57:43Z"
-  },
-  {
-    "repo": "keycloak/keycloak",
-    "tier": "Incubating",
-    "lang": "Java",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-    "ai_related": false,
-    "title": "OIDC identity provider claim filter ignores claims returned by the userinfo endpoint",
-    "url": "https://github.com/keycloak/keycloak/issues/55074",
-    "labels": [
-      "kind/enhancement",
-      "help wanted",
-      "area/identity-brokering",
-      "team/core-iam",
-      "priority/low",
-      "status/labeled-by-bot"
-    ],
-    "created_at": "2026-11-12T06:01:15Z"
-  },
-  {
-    "repo": "keycloak/keycloak",
-    "tier": "Incubating",
-    "lang": "Java",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-    "ai_related": false,
-    "title": "persian language is missing font and styling",
-    "url": "https://github.com/keycloak/keycloak/issues/55023",
-    "labels": [
-      "kind/enhancement",
-      "area/translations",
-      "help wanted",
-      "team/community"
-    ],
-    "created_at": "2026-11-11T05:14:49Z"
-  },
-  {
-    "repo": "keycloak/keycloak",
-    "tier": "Incubating",
-    "lang": "Java",
-    "category": "Provisioning",
-    "subcategory": "Security & Compliance",
-    "description": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
-    "ai_related": false,
-    "title": "When Keycloak generates a location for a HTTP 302 query parameter auth_session_id is not signed Base64 encoded",
-    "url": "https://github.com/keycloak/keycloak/issues/54953",
-    "labels": [
-      "area/authentication",
-      "kind/bug",
-      "help wanted",
-      "status/auto-expire",
-      "status/auto-bump",
-      "priority/normal",
-      "team/core-authn"
-    ],
-    "created_at": "2026-11-10T07:47:10Z"
   },
   {
     "repo": "keylime/keylime",
@@ -7610,6 +7609,57 @@
       "help wanted"
     ],
     "created_at": "2026-12-08T20:14:01Z"
+  },
+  {
+    "repo": "kyverno/kyverno",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "",
+    "ai_related": false,
+    "title": "test: fix shared names and tight timeouts in flaky conformance tests",
+    "url": "https://github.com/kyverno/kyverno/issues/19385",
+    "labels": [
+      "good first issue",
+      "kind/e2e-tests",
+      "flaky-test"
+    ],
+    "created_at": "2026-12-21T06:56:15Z"
+  },
+  {
+    "repo": "kyverno/kyverno",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "",
+    "ai_related": false,
+    "title": "CI: retry network-dependent E2E setup steps",
+    "url": "https://github.com/kyverno/kyverno/issues/19384",
+    "labels": [
+      "good first issue",
+      "kind/ci",
+      "kind/e2e-tests"
+    ],
+    "created_at": "2026-12-21T06:56:12Z"
+  },
+  {
+    "repo": "kyverno/kyverno",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "description": "",
+    "ai_related": false,
+    "title": "test: set chainsaw cleanup and delete timeouts in all conformance suites",
+    "url": "https://github.com/kyverno/kyverno/issues/19382",
+    "labels": [
+      "good first issue",
+      "kind/e2e-tests",
+      "flaky-test"
+    ],
+    "created_at": "2026-12-21T06:56:06Z"
   },
   {
     "repo": "kyverno/kyverno",
@@ -13714,22 +13764,6 @@
     "subcategory": "Container Runtime",
     "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices",
     "ai_related": false,
-    "title": "feat: `wasmedge_tensorflowlite` plug-in support for Android platform.",
-    "url": "https://github.com/WasmEdge/WasmEdge/issues/3302",
-    "labels": [
-      "enhancement",
-      "help wanted"
-    ],
-    "created_at": "2024-03-22T16:10:50Z"
-  },
-  {
-    "repo": "wasmedge/wasmedge",
-    "tier": "Sandbox",
-    "lang": "C++",
-    "category": "Runtime",
-    "subcategory": "Container Runtime",
-    "description": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices",
-    "ai_related": false,
     "title": "feat: Add FreeBSD Support",
     "url": "https://github.com/WasmEdge/WasmEdge/issues/3145",
     "labels": [
@@ -17604,6 +17638,26 @@
     "subcategory": "Scheduling & Orchestration",
     "description": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications",
     "ai_related": false,
+    "title": "[Declarative Validation] Migrate Pod types handwritten validations to DV",
+    "url": "https://github.com/kubernetes/kubernetes/issues/145215",
+    "labels": [
+      "kind/cleanup",
+      "sig/api-machinery",
+      "help wanted",
+      "area/code-generation",
+      "needs-triage",
+      "area/api-validation"
+    ],
+    "created_at": "2026-12-21T08:53:48Z"
+  },
+  {
+    "repo": "kubernetes/kubernetes",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Orchestration & Management",
+    "subcategory": "Scheduling & Orchestration",
+    "description": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications",
+    "ai_related": false,
     "title": "[Flaking Test] [sig-node] [Feature:CriProxy] specs fail when they run right after \"should handle streaming timeout\" or \"Cgroup Driver From CRI ... CRI is outdated\"",
     "url": "https://github.com/kubernetes/kubernetes/issues/144622",
     "labels": [
@@ -18103,24 +18157,6 @@
       "triage/accepted"
     ],
     "created_at": "2025-09-11T20:05:51Z"
-  },
-  {
-    "repo": "kubernetes/kubernetes",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications",
-    "ai_related": false,
-    "title": "Prevent duplicate initializations of cache and etcd store",
-    "url": "https://github.com/kubernetes/kubernetes/issues/133877",
-    "labels": [
-      "kind/bug",
-      "sig/api-machinery",
-      "help wanted",
-      "triage/accepted"
-    ],
-    "created_at": "2025-09-03T15:53:33Z"
   },
   {
     "repo": "kubeslice/kubeslice",
@@ -19400,23 +19436,6 @@
       "kind/documentation"
     ],
     "created_at": "2026-09-01T08:28:17Z"
-  },
-  {
-    "repo": "volcano-sh/volcano",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Orchestration & Management",
-    "subcategory": "Scheduling & Orchestration",
-    "description": "A Kubernetes native system for high-performance workloads",
-    "ai_related": false,
-    "title": "HAMi DeviceShare can skip Ascend device enforcement after NodeInfo initializes before DeviceShare",
-    "url": "https://github.com/volcano-sh/volcano/issues/5846",
-    "labels": [
-      "help wanted",
-      "kind/bug",
-      "priority/important-soon"
-    ],
-    "created_at": "2026-08-11T02:46:38Z"
   },
   {
     "repo": "volcano-sh/volcano",
@@ -29858,26 +29877,6 @@
     "subcategory": "Application Definition & Image Build",
     "description": "Make shipping applications more enjoyable",
     "ai_related": false,
-    "title": "A trait's `conflictsWith` doesn't match a crate definition by its full name",
-    "url": "https://github.com/kubevela/kubevela/issues/7968",
-    "labels": [
-      "type/bug",
-      "good first issue",
-      "area/trait",
-      "effort/small",
-      "area/webhook",
-      "backport release-1.12"
-    ],
-    "created_at": "2026-12-11T14:11:17Z"
-  },
-  {
-    "repo": "kubevela/kubevela",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Application Definition & Image Build",
-    "description": "Make shipping applications more enjoyable",
-    "ai_related": false,
     "title": "[Enhancement] vela show --web: list every definition version, and use \"version\" in the not-found error",
     "url": "https://github.com/kubevela/kubevela/issues/7794",
     "labels": [
@@ -32319,6 +32318,23 @@
     "subcategory": "Continuous Integration & Delivery",
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
+    "title": "Website: keep keyboard focus when unticking a category on the Ecosystem page",
+    "url": "https://github.com/openriti-platform/openriti/issues/5935",
+    "labels": [
+      "good first issue",
+      "Type/Improvement",
+      "area/docs"
+    ],
+    "created_at": "2026-12-21T06:02:42Z"
+  },
+  {
+    "repo": "openchoreo/openchoreo",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "App Definition and Development",
+    "subcategory": "Continuous Integration & Delivery",
+    "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
+    "ai_related": true,
     "title": "New adapter to use loki as a logs backend",
     "url": "https://github.com/openriti-platform/openriti/issues/5932",
     "labels": [
@@ -32787,22 +32803,6 @@
     "created_at": "2026-06-01T18:58:45Z"
   },
   {
-    "repo": "openchoreo/openchoreo",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Continuous Integration & Delivery",
-    "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
-    "ai_related": true,
-    "title": "Disable OpenObserve access logs to reduce log noise",
-    "url": "https://github.com/openriti-platform/openriti/issues/3444",
-    "labels": [
-      "good first issue",
-      "Type/Improvement"
-    ],
-    "created_at": "2026-05-12T11:23:36Z"
-  },
-  {
     "repo": "openkruise/kruise",
     "tier": "Incubating",
     "lang": "Go",
@@ -32885,23 +32885,6 @@
       "pinned"
     ],
     "created_at": "2020-06-12T03:45:12Z"
-  },
-  {
-    "repo": "pipe-cd/pipecd",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Continuous Integration & Delivery",
-    "description": "GitOps style continuous delivery platform that provides consistent deployment and operations experience for any applications",
-    "ai_related": false,
-    "title": "Add a community meetings calendar to the website",
-    "url": "https://github.com/pipe-cd/pipecd/issues/7648",
-    "labels": [
-      "good first issue",
-      "area/docs",
-      "community"
-    ],
-    "created_at": "2026-11-18T09:01:22Z"
   },
   {
     "repo": "pipe-cd/pipecd",
@@ -37713,8 +37696,7 @@
     "url": "https://github.com/perses/perses/issues/3654",
     "labels": [
       "good first issue",
-      "ui",
-      "priority/P1"
+      "ui"
     ],
     "created_at": "2025-11-28T16:49:07Z"
   },
@@ -37747,8 +37729,7 @@
     "url": "https://github.com/perses/perses/issues/3580",
     "labels": [
       "good first issue",
-      "ui",
-      "priority/P2"
+      "ui"
     ],
     "created_at": "2025-11-12T13:06:25Z"
   },
@@ -37765,7 +37746,6 @@
     "labels": [
       "good first issue",
       "ui",
-      "priority/P2",
       "plugin"
     ],
     "created_at": "2025-09-10T08:07:52Z"
@@ -37782,8 +37762,7 @@
     "url": "https://github.com/perses/perses/issues/3322",
     "labels": [
       "good first issue",
-      "ui",
-      "priority/P2"
+      "ui"
     ],
     "created_at": "2025-09-10T08:05:44Z"
   },
@@ -37799,8 +37778,7 @@
     "url": "https://github.com/perses/perses/issues/3258",
     "labels": [
       "good first issue",
-      "ui",
-      "priority/P2"
+      "ui"
     ],
     "created_at": "2025-08-29T10:05:57Z"
   },
@@ -37816,8 +37794,7 @@
     "url": "https://github.com/perses/perses/issues/3222",
     "labels": [
       "good first issue",
-      "ui",
-      "priority/P2"
+      "ui"
     ],
     "created_at": "2025-08-22T11:33:40Z"
   },
@@ -37834,7 +37811,6 @@
     "labels": [
       "good first issue",
       "ui",
-      "priority/P2",
       "plugin"
     ],
     "created_at": "2025-08-06T13:04:29Z"
@@ -37851,8 +37827,7 @@
     "url": "https://github.com/perses/perses/issues/2098",
     "labels": [
       "good first issue",
-      "ui",
-      "priority/P2"
+      "ui"
     ],
     "created_at": "2024-07-01T09:39:51Z"
   },
@@ -37868,8 +37843,7 @@
     "url": "https://github.com/perses/perses/issues/4282",
     "labels": [
       "help wanted",
-      "ui",
-      "priority/P2"
+      "ui"
     ],
     "created_at": "2026-07-21T09:57:21Z"
   },
@@ -37886,7 +37860,6 @@
     "labels": [
       "help wanted",
       "api",
-      "priority/P1",
       "needs investigation"
     ],
     "created_at": "2026-07-20T07:39:05Z"
@@ -37949,7 +37922,6 @@
     "url": "https://github.com/perses/perses/issues/3716",
     "labels": [
       "help wanted",
-      "priority/P2",
       "plugin"
     ],
     "created_at": "2025-12-17T07:18:52Z"
@@ -37966,7 +37938,6 @@
     "url": "https://github.com/perses/perses/issues/3592",
     "labels": [
       "help wanted",
-      "priority/P2",
       "plugin"
     ],
     "created_at": "2025-11-17T14:24:17Z"
@@ -37983,8 +37954,7 @@
     "url": "https://github.com/perses/perses/issues/3469",
     "labels": [
       "help wanted",
-      "ui",
-      "priority/P2"
+      "ui"
     ],
     "created_at": "2025-10-15T21:53:15Z"
   },
@@ -38001,7 +37971,6 @@
     "labels": [
       "help wanted",
       "api",
-      "priority/P2",
       "needs investigation"
     ],
     "created_at": "2025-07-07T14:18:36Z"
@@ -39998,8 +39967,8 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "🐛 Hold guard re-holds a PR whose current commit a trusted merger already approved on GitHub",
-    "url": "https://github.com/hivecommons/hive/issues/25725",
+    "title": "🐛 Activity monitor says the scanner will pick up an issue the churn guard withholds",
+    "url": "https://github.com/hivecommons/hive/issues/25797",
     "labels": [
       "bug",
       "help wanted",
@@ -40008,7 +39977,86 @@
       "hive/claimed-by-human",
       "v6"
     ],
-    "created_at": "2026-12-21T01:05:37Z"
+    "created_at": "2026-12-21T12:48:14Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 Regression (#25748): stall fallback labels needs-human on PRs already waiting on a person",
+    "url": "https://github.com/hivecommons/hive/issues/25793",
+    "labels": [
+      "bug",
+      "help wanted",
+      "kind/bug",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-21T12:38:07Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 A PR the merge gate holds on a failed non-required workflow run shows \"Will merge on its own\" and reaches no one",
+    "url": "https://github.com/hivecommons/hive/issues/25791",
+    "labels": [
+      "bug",
+      "help wanted",
+      "kind/bug",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-21T12:32:22Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "✨ Live activity: show how long each run took, and failure reasons in red",
+    "url": "https://github.com/hivecommons/hive/issues/25790",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "kind/feature",
+      "stage/040-covered-by-pr",
+      "v6"
+    ],
+    "created_at": "2026-12-21T12:30:36Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "✨ Dashboard: say in plain words, in red, why a LiteLLM alias's real model is unknown",
+    "url": "https://github.com/hivecommons/hive/issues/25789",
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "kind/feature",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-21T12:23:17Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40026,25 +40074,6 @@
       "stage/040-covered-by-pr"
     ],
     "created_at": "2026-12-21T00:34:11Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 Activity monitor calls a dead-lane adopt offer a maintainer ask under maintainer_policy ask",
-    "url": "https://github.com/hivecommons/hive/issues/25710",
-    "labels": [
-      "bug",
-      "help wanted",
-      "kind/bug",
-      "stage/040-covered-by-pr",
-      "v6"
-    ],
-    "created_at": "2026-12-20T22:26:14Z"
   },
   {
     "repo": "hivecommons/hive",
