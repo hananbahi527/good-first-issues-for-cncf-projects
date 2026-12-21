@@ -3121,23 +3121,6 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
-    "title": "[UI] Third-click sort reset does not clear sort order in resources table",
-    "url": "https://github.com/meshery/meshery/issues/26203",
-    "labels": [
-      "kind/bug",
-      "help wanted",
-      "component/ui"
-    ],
-    "created_at": "2026-12-20T14:42:43Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
     "title": "[CI] Add a single local command that reproduces the required Go checks (`make verify`)",
     "url": "https://github.com/meshery/meshery/issues/26147",
     "labels": [
@@ -3494,6 +3477,24 @@
       "area/devops"
     ],
     "created_at": "2026-10-16T13:00:46Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "[Docs] Right-side Table of Contents lacks scrollspy highlighting and auto-scroll for active sections",
+    "url": "https://github.com/meshery/meshery/issues/22393",
+    "labels": [
+      "help wanted",
+      "area/docs",
+      "language/markdown",
+      "framework/hugo"
+    ],
+    "created_at": "2026-10-15T21:30:18Z"
   },
   {
     "repo": "metal3-io/baremetal-operator",
@@ -24260,7 +24261,7 @@
   {
     "repo": "openeverest/openeverest",
     "tier": "Sandbox",
-    "lang": "TypeScript",
+    "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Database",
     "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -24279,7 +24280,7 @@
   {
     "repo": "openeverest/openeverest",
     "tier": "Sandbox",
-    "lang": "TypeScript",
+    "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Database",
     "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -24298,7 +24299,7 @@
   {
     "repo": "openeverest/openeverest",
     "tier": "Sandbox",
-    "lang": "TypeScript",
+    "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Database",
     "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -24317,7 +24318,7 @@
   {
     "repo": "openeverest/openeverest",
     "tier": "Sandbox",
-    "lang": "TypeScript",
+    "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Database",
     "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -24336,7 +24337,7 @@
   {
     "repo": "openeverest/openeverest",
     "tier": "Sandbox",
-    "lang": "TypeScript",
+    "lang": "Go",
     "category": "App Definition and Development",
     "subcategory": "Database",
     "description": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
@@ -32318,6 +32319,38 @@
     "subcategory": "Continuous Integration & Delivery",
     "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
     "ai_related": true,
+    "title": "New adapter to use loki as a logs backend",
+    "url": "https://github.com/openriti-platform/openriti/issues/5932",
+    "labels": [
+      "good first issue",
+      "reportedBy/community"
+    ],
+    "created_at": "2026-12-18T19:49:17Z"
+  },
+  {
+    "repo": "openchoreo/openchoreo",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "App Definition and Development",
+    "subcategory": "Continuous Integration & Delivery",
+    "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
+    "ai_related": true,
+    "title": "tracing-opensearch: trace list drops every trace whose root span is another service's (tracing proxy in front of the workload)",
+    "url": "https://github.com/openriti-platform/openriti/issues/5931",
+    "labels": [
+      "good first issue",
+      "reportedBy/community"
+    ],
+    "created_at": "2026-12-16T17:24:01Z"
+  },
+  {
+    "repo": "openchoreo/openchoreo",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "App Definition and Development",
+    "subcategory": "Continuous Integration & Delivery",
+    "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
+    "ai_related": true,
     "title": "Upgrade agent-sandbox module to kubernetes-sigs/agent-sandbox from `v0.4.6` to `v1.0.14`",
     "url": "https://github.com/openriti-platform/openriti/issues/5871",
     "labels": [
@@ -32768,37 +32801,6 @@
       "Type/Improvement"
     ],
     "created_at": "2026-05-12T11:23:36Z"
-  },
-  {
-    "repo": "openchoreo/openchoreo",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Continuous Integration & Delivery",
-    "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
-    "ai_related": true,
-    "title": "Show events and spec for rendered releases on release details page",
-    "url": "https://github.com/openriti-platform/openriti/issues/3443",
-    "labels": [
-      "good first issue"
-    ],
-    "created_at": "2026-05-12T11:20:32Z"
-  },
-  {
-    "repo": "openchoreo/openchoreo",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "App Definition and Development",
-    "subcategory": "Continuous Integration & Delivery",
-    "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
-    "ai_related": true,
-    "title": "Users are not given a clear error in UI about failing workflow",
-    "url": "https://github.com/openriti-platform/openriti/issues/3017",
-    "labels": [
-      "good first issue",
-      "Type/Task"
-    ],
-    "created_at": "2026-04-01T05:25:25Z"
   },
   {
     "repo": "openkruise/kruise",
@@ -35911,23 +35913,6 @@
     "subcategory": "Observability",
     "description": "Fluentd is an open source data collector for unified logging layer",
     "ai_related": false,
-    "title": "output: no error log when chunks are dropped at the retry limit after a rollback",
-    "url": "https://github.com/fluent/fluentd/issues/5791",
-    "labels": [
-      "bug",
-      "help wanted",
-      "good first issue"
-    ],
-    "created_at": "2026-12-19T03:50:42Z"
-  },
-  {
-    "repo": "fluent/fluentd",
-    "tier": "Graduated",
-    "lang": "Ruby",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Fluentd is an open source data collector for unified logging layer",
-    "ai_related": false,
     "title": "emit warning along with unmatched line",
     "url": "https://github.com/fluent/fluentd/issues/3501",
     "labels": [
@@ -37217,6 +37202,22 @@
     "subcategory": "Observability",
     "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
     "ai_related": false,
+    "title": "[Bug]: ClickHouse trace writer does not guarantee idempotent writes",
+    "url": "https://github.com/jaegertracing/jaeger/issues/10457",
+    "labels": [
+      "bug",
+      "help wanted"
+    ],
+    "created_at": "2026-12-13T03:39:03Z"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "tier": "Graduated",
+    "lang": "Go",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+    "ai_related": false,
     "title": "[Bug]: ClickHouse structured error filters ignore the status-derived error convention",
     "url": "https://github.com/jaegertracing/jaeger/issues/10444",
     "labels": [
@@ -37429,21 +37430,6 @@
       "help wanted"
     ],
     "created_at": "2026-11-20T11:06:45Z"
-  },
-  {
-    "repo": "jaegertracing/jaeger",
-    "tier": "Graduated",
-    "lang": "Go",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
-    "ai_related": false,
-    "title": "[Bug]: Memory storage matches trace_id / span_id filters case-sensitively, while Elasticsearch lowercases them",
-    "url": "https://github.com/jaegertracing/jaeger/issues/10224",
-    "labels": [
-      "help wanted"
-    ],
-    "created_at": "2026-11-19T20:53:27Z"
   },
   {
     "repo": "k8sgpt-ai/k8sgpt",
@@ -40012,34 +39998,17 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[selfreport] unclassified_error_repeated: issue stage labels: no-PR park held by writeback gate",
-    "url": "https://github.com/hivecommons/hive/issues/25698",
+    "title": "🐛 Hold guard re-holds a PR whose current commit a trusted merger already approved on GitHub",
+    "url": "https://github.com/hivecommons/hive/issues/25725",
     "labels": [
+      "bug",
       "help wanted",
-      "stage/040-covered-by-pr",
-      "hive/claimed-by-human"
-    ],
-    "created_at": "2026-12-20T19:13:23Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[redteam] ioscan does not block defense-lowering cases R01-R06",
-    "url": "https://github.com/hivecommons/hive/issues/25694",
-    "labels": [
-      "help wanted",
-      "security",
+      "kind/bug",
       "stage/040-covered-by-pr",
       "hive/claimed-by-human",
-      "agent/redteam",
-      "agent/unknown"
+      "v6"
     ],
-    "created_at": "2026-12-20T17:52:10Z"
+    "created_at": "2026-12-21T01:05:37Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40049,16 +40018,33 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "✨ Inbox: let the owner find and recover items and folders hidden from them",
-    "url": "https://github.com/hivecommons/hive/issues/25430",
+    "title": "📝 RFC: A consistent, predictable issue-to-merge stage ladder",
+    "url": "https://github.com/hivecommons/hive/issues/25721",
     "labels": [
-      "enhancement",
       "help wanted",
-      "kind/feature",
+      "proposal",
+      "stage/040-covered-by-pr"
+    ],
+    "created_at": "2026-12-21T00:34:11Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 Activity monitor calls a dead-lane adopt offer a maintainer ask under maintainer_policy ask",
+    "url": "https://github.com/hivecommons/hive/issues/25710",
+    "labels": [
+      "bug",
+      "help wanted",
+      "kind/bug",
       "stage/040-covered-by-pr",
       "v6"
     ],
-    "created_at": "2026-12-19T13:52:13Z"
+    "created_at": "2026-12-20T22:26:14Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40109,68 +40095,11 @@
     "labels": [
       "help wanted",
       "hive/verified-open",
+      "stage/010-actionable",
       "hive/partially-addressed",
-      "stage/018-open-for-discussion"
+      "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
     ],
     "created_at": "2026-12-18T22:51:05Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ feature: point :latest image tags at v6 :stable instead of v5",
-    "url": "https://github.com/hivecommons/hive/issues/25245",
-    "labels": [
-      "help wanted",
-      "triage/accepted",
-      "hive/verified-open",
-      "stage/010-actionable",
-      "hive/partially-addressed"
-    ],
-    "created_at": "2026-12-18T18:54:44Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 bug: [v5 backport] hive-contributor:latest still lacks #23422 Claude token refresh fix (#23391)",
-    "url": "https://github.com/hivecommons/hive/issues/25244",
-    "labels": [
-      "help wanted",
-      "triage/accepted",
-      "hive/verified-open",
-      "stage/010-actionable",
-      "hive/partially-addressed"
-    ],
-    "created_at": "2026-12-18T18:48:36Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ Let an owner assign a connected contributor relay to review PRs from the dashboard",
-    "url": "https://github.com/hivecommons/hive/issues/25133",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "kind/feature",
-      "stage/040-covered-by-pr",
-      "hive/re-authored",
-      "v6"
-    ],
-    "created_at": "2026-12-18T12:46:26Z"
   },
   {
     "repo": "hivecommons/hive",
