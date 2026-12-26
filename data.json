@@ -15036,6 +15036,38 @@
     "subcategory": "Scheduling & Orchestration",
     "description": "Heterogeneous AI Computing Virtualization Middleware",
     "ai_related": false,
+    "title": "Moore Threads core requests from 17 to 100 pass validation but can never fit on a 16-core card",
+    "url": "https://github.com/Project-HAMi/HAMi/issues/4012",
+    "labels": [
+      "kind/bug",
+      "good first issue"
+    ],
+    "created_at": "2026-12-26T12:32:02Z"
+  },
+  {
+    "repo": "project-hami/hami",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Orchestration & Management",
+    "subcategory": "Scheduling & Orchestration",
+    "description": "Heterogeneous AI Computing Virtualization Middleware",
+    "ai_related": false,
+    "title": "Webhook rejects Metax sGPU online pods against vcore ResourceQuota",
+    "url": "https://github.com/Project-HAMi/HAMi/issues/4009",
+    "labels": [
+      "kind/bug",
+      "good first issue"
+    ],
+    "created_at": "2026-12-26T12:24:30Z"
+  },
+  {
+    "repo": "project-hami/hami",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Orchestration & Management",
+    "subcategory": "Scheduling & Orchestration",
+    "description": "Heterogeneous AI Computing Virtualization Middleware",
+    "ai_related": false,
     "title": "fix(nvidia): mask zero-GPU containers in mixed GPU pods",
     "url": "https://github.com/Project-HAMi/HAMi/issues/3881",
     "labels": [
@@ -18413,8 +18445,8 @@
     "labels": [
       "kind/bug",
       "help wanted",
-      "needs-sha",
-      "stage/005-excluded"
+      "stage/040-covered-by-pr",
+      "needs-sha"
     ],
     "created_at": "2026-08-20T14:50:37Z"
   },
@@ -39707,15 +39739,132 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[Tests] v6 test failure on cc21dac",
-    "url": "https://github.com/hivecommons/hive/issues/27080",
+    "title": "🐛 The hive asks a maintainer what an issue waits for, although the worker already named it",
+    "url": "https://github.com/hivecommons/hive/issues/27140",
     "labels": [
+      "bug",
       "help wanted",
       "kind/bug",
-      "ci-failure",
+      "stage/010-actionable",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-26T12:43:54Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 A pull request held by a check GitHub left unfinished says it merges on its own, and nobody is asked",
+    "url": "https://github.com/hivecommons/hive/issues/27138",
+    "labels": [
+      "bug",
+      "help wanted",
+      "kind/bug",
+      "stage/020-claimed",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-26T12:32:21Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 A check that starts again on the same commit drops the running fix task and revokes its push key",
+    "url": "https://github.com/hivecommons/hive/issues/27136",
+    "labels": [
+      "bug",
+      "help wanted",
+      "kind/bug",
+      "stage/020-claimed",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-26T12:26:39Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "🐛 hivectl: HIVE_CONTAINER_CPUS is ignored by relay start, so every relay gets 2 CPUs",
+    "url": "https://github.com/hivecommons/hive/issues/27135",
+    "labels": [
+      "bug",
+      "help wanted",
+      "kind/bug",
+      "stage/020-claimed",
+      "hive/claimed-by-human",
+      "v6"
+    ],
+    "created_at": "2026-12-26T12:26:18Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[quality] Gate proposal: inline workflow scripts with no test that runs them",
+    "url": "https://github.com/hivecommons/hive/issues/27131",
+    "labels": [
+      "help wanted",
+      "testing",
+      "agent/quality",
       "stage/045-needs-decision"
     ],
-    "created_at": "2026-12-26T00:49:30Z"
+    "created_at": "2026-12-26T11:55:00Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[quality] Workflow applier refuses approvers with the Maintain role",
+    "url": "https://github.com/hivecommons/hive/issues/27129",
+    "labels": [
+      "help wanted",
+      "testing",
+      "agent/quality",
+      "hive/claimed-by-scanner",
+      "stage/040-covered-by-pr",
+      "hive/workflows-lane"
+    ],
+    "created_at": "2026-12-26T11:54:56Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "✨ feat: add meetings.transcribe_model and meetings.tts_model and pass them to Quorum",
+    "url": "https://github.com/hivecommons/hive/issues/27113",
+    "labels": [
+      "help wanted",
+      "needs-human",
+      "stage/045-needs-decision"
+    ],
+    "created_at": "2026-12-26T08:17:09Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -39731,8 +39880,8 @@
       "bug",
       "help wanted",
       "kind/bug",
-      "needs-human",
-      "stage/045-needs-decision",
+      "approved-direction",
+      "stage/010-actionable",
       "v6"
     ],
     "created_at": "2026-12-26T00:22:02Z"
@@ -39751,8 +39900,8 @@
       "help wanted",
       "kind/bug",
       "agent/scanner",
-      "needs-human",
-      "stage/045-needs-decision"
+      "approved-direction",
+      "stage/010-actionable"
     ],
     "created_at": "2026-12-25T23:40:25Z"
   },
@@ -39866,28 +40015,6 @@
       "stage/040-covered-by-pr"
     ],
     "created_at": "2026-12-23T00:36:46Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[scanner] Digest-verifiable deployment: verify the spoke's running image digest against the hub-resolved channel digest",
-    "url": "https://github.com/hivecommons/hive/issues/26127",
-    "labels": [
-      "help wanted",
-      "priority/medium",
-      "kind/feature",
-      "agent/scanner",
-      "roadmap",
-      "stage/040-covered-by-pr",
-      "hive/partially-addressed",
-      "agent/unknown"
-    ],
-    "created_at": "2026-12-22T13:19:03Z"
   },
   {
     "repo": "hivecommons/hive",
