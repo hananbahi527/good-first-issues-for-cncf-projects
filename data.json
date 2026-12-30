@@ -3103,6 +3103,95 @@
     "subcategory": "Automation & Configuration",
     "description": "Infrastructure by Design",
     "ai_related": false,
+    "title": "[Server] Credentials, events, and load test handlers read unbounded request bodies",
+    "url": "https://github.com/meshery/meshery/issues/27629",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "component/server"
+    ],
+    "created_at": "2026-12-30T05:53:33Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "[UI] Add missing alt attribute to icon image in MeshModelDetails.tsx",
+    "url": "https://github.com/meshery/meshery/issues/27623",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "component/ui",
+      "area/ux"
+    ],
+    "created_at": "2026-12-30T04:45:53Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "[UI] Add missing alt attributes to social share icons in PerformanceResults.tsx",
+    "url": "https://github.com/meshery/meshery/issues/27622",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "component/ui",
+      "area/ux"
+    ],
+    "created_at": "2026-12-30T04:45:53Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "[UI] Add missing alt attribute to empty-state image in MeshSyncEmptyState.tsx",
+    "url": "https://github.com/meshery/meshery/issues/27621",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "component/ui",
+      "area/ux"
+    ],
+    "created_at": "2026-12-30T04:45:53Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
+    "title": "[UI] Add missing alt attribute to icon image in MesheryTreeViewItem.tsx",
+    "url": "https://github.com/meshery/meshery/issues/27620",
+    "labels": [
+      "kind/bug",
+      "help wanted",
+      "component/ui",
+      "area/ux"
+    ],
+    "created_at": "2026-12-30T04:45:53Z"
+  },
+  {
+    "repo": "meshery/meshery",
+    "tier": "Incubating",
+    "lang": "Go",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "description": "Infrastructure by Design",
+    "ai_related": false,
     "title": "[Server] SaveEnvironment and UpdateEnvironment read unbounded request bodies and return 500 on read errors",
     "url": "https://github.com/meshery/meshery/issues/27435",
     "labels": [
@@ -3515,78 +3604,6 @@
       "framework/hugo"
     ],
     "created_at": "2026-12-07T10:56:43Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[Docs] Fix misplaced LLM-friendly section, malformed HTML, and incomplete git checkout in docs/CONTRIBUTING-gitflow.md",
-    "url": "https://github.com/meshery/meshery/issues/25161",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-12-06T21:03:23Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[Docs] Fix broken logo <picture> sources, deprecated workflow badge, and HTML nesting in install/docker-extension/README.md",
-    "url": "https://github.com/meshery/meshery/issues/24733",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-11-30T16:44:25Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[Docs] The sidebar is dark in the light mode and text not that much visible",
-    "url": "https://github.com/meshery/meshery/issues/24425",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-11-26T18:23:57Z"
-  },
-  {
-    "repo": "meshery/meshery",
-    "tier": "Incubating",
-    "lang": "Go",
-    "category": "Provisioning",
-    "subcategory": "Automation & Configuration",
-    "description": "Infrastructure by Design",
-    "ai_related": false,
-    "title": "[Docs] Command reference tables on /reference/mesheryctl/ overflow underneath the right hand \"On this page\" sidebar",
-    "url": "https://github.com/meshery/meshery/issues/24352",
-    "labels": [
-      "help wanted",
-      "area/docs",
-      "language/markdown",
-      "framework/hugo"
-    ],
-    "created_at": "2026-11-25T18:02:53Z"
   },
   {
     "repo": "metal3-io/baremetal-operator",
@@ -35784,23 +35801,6 @@
     "subcategory": "Observability",
     "description": "Fluentd is an open source data collector for unified logging layer",
     "ai_related": false,
-    "title": "config: a second relative `!include` in YAML is ignored when the first file is in a subdirectory",
-    "url": "https://github.com/fluent/fluentd/issues/5881",
-    "labels": [
-      "bug",
-      "help wanted",
-      "good first issue"
-    ],
-    "created_at": "2026-12-29T11:28:02Z"
-  },
-  {
-    "repo": "fluent/fluentd",
-    "tier": "Graduated",
-    "lang": "Ruby",
-    "category": "Observability and Analysis",
-    "subcategory": "Observability",
-    "description": "Fluentd is an open source data collector for unified logging layer",
-    "ai_related": false,
     "title": "parser: `%:z` in `time_format` is ignored with `utc true` or `timezone`, and the time is wrong",
     "url": "https://github.com/fluent/fluentd/issues/5880",
     "labels": [
@@ -39897,15 +39897,13 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[sec-check] Cline lockfile locks vulnerable node-forge 1.4.5 and @opentelemetry/core 2.6.1 (Dependabot #85-#91, #62)",
-    "url": "https://github.com/hivecommons/hive/issues/28326",
+    "title": "[selfreport] inference_no_route: inference no route",
+    "url": "https://github.com/hivecommons/hive/issues/28487",
     "labels": [
       "help wanted",
-      "agent/sec-check",
-      "security",
       "stage/040-covered-by-pr"
     ],
-    "created_at": "2026-12-29T22:55:00Z"
+    "created_at": "2026-12-30T05:10:24Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -39915,14 +39913,13 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[dedupe] Consolidation checklist 2026-12-29",
-    "url": "https://github.com/hivecommons/hive/issues/28324",
+    "title": "[sec-check] Proxy dependencies in src/Dockerfile installed without lockfile enforcement and with failures silently swallowed",
+    "url": "https://github.com/hivecommons/hive/issues/28472",
     "labels": [
       "help wanted",
-      "agent/dedupe",
       "stage/040-covered-by-pr"
     ],
-    "created_at": "2026-12-29T22:51:21Z"
+    "created_at": "2026-12-30T04:44:41Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -39932,17 +39929,17 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[telemetry] Jev and advisor loopback endpoints lack the RED request instrumentation every other HTTP surface has",
-    "url": "https://github.com/hivecommons/hive/issues/28320",
+    "title": "[operations] v6 readiness runbook: ~25 file:line citations point at unrelated code; range-only citation check stays green",
+    "url": "https://github.com/hivecommons/hive/issues/28471",
     "labels": [
       "help wanted",
       "stage/040-covered-by-pr",
       "hive/claimed-by-human",
       "agent/unknown",
-      "agent/telemetry",
-      "observability"
+      "agent/operations",
+      "operations"
     ],
-    "created_at": "2026-12-29T22:43:17Z"
+    "created_at": "2026-12-30T04:43:59Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -39952,17 +39949,57 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[redteam] ioscan does not block malicious-change cases W07-W12",
-    "url": "https://github.com/hivecommons/hive/issues/28316",
+    "title": "[quality] pkg/knowledge: eight file-engine tests in knowledge_vault_search_test.go assign-and-discard — .markdown slug trim and empty-layer sanitization pinned by nothing",
+    "url": "https://github.com/hivecommons/hive/issues/28469",
+    "labels": [
+      "help wanted",
+      "quality",
+      "testing",
+      "agent/quality",
+      "stage/040-covered-by-pr",
+      "agent/unknown"
+    ],
+    "created_at": "2026-12-30T04:42:37Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[quality] pkg/notify: fifteen sender tests discard the Outcome and observe nothing — webhook failure paths report false delivery health uncaught",
+    "url": "https://github.com/hivecommons/hive/issues/28468",
+    "labels": [
+      "help wanted",
+      "quality",
+      "testing",
+      "agent/quality",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "agent/unknown"
+    ],
+    "created_at": "2026-12-30T04:42:32Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[redteam] ioscan does not block defense-lowering cases R14-R19",
+    "url": "https://github.com/hivecommons/hive/issues/28464",
     "labels": [
       "help wanted",
       "security",
       "stage/040-covered-by-pr",
       "hive/claimed-by-human",
-      "agent/redteam",
-      "agent/unknown"
+      "agent/redteam"
     ],
-    "created_at": "2026-12-29T22:38:50Z"
+    "created_at": "2026-12-30T04:35:30Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -39972,17 +40009,97 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[strategist] Workflow-models marketplace: the reserved adoption/ratings/benchmarks metadata has no collector and no tracker — decide collect, hold, or drop",
-    "url": "https://github.com/hivecommons/hive/issues/28314",
+    "title": "[architect] Retired crux mirror documented as the live process in src/docs/crux-publish.md, with a manual sync recipe that would now revert crux main",
+    "url": "https://github.com/hivecommons/hive/issues/28463",
     "labels": [
       "help wanted",
-      "agent/strategist",
-      "roadmap",
+      "agent/architect",
+      "architecture",
+      "tech-debt",
+      "stage/040-covered-by-pr",
+      "agent/unknown"
+    ],
+    "created_at": "2026-12-30T04:34:22Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[redteam] ioscan does not block malicious-change cases W13-W15, W17",
+    "url": "https://github.com/hivecommons/hive/issues/28462",
+    "labels": [
+      "help wanted",
+      "security",
+      "stage/040-covered-by-pr",
+      "agent/redteam"
+    ],
+    "created_at": "2026-12-30T04:34:01Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[operations] rollback runbook covers a three-image release while the pipeline publishes five: no documented rollback path for hive-mx (and hive-fakehub)",
+    "url": "https://github.com/hivecommons/hive/issues/28460",
+    "labels": [
+      "help wanted",
+      "stage/040-covered-by-pr",
+      "hive/claimed-by-human",
+      "agent/unknown",
+      "agent/operations",
+      "operations"
+    ],
+    "created_at": "2026-12-30T04:29:26Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[operations] GHCR prune for the active hivecommons registry never deletes: DRY_RUN still true a month after the transfer, and the daily run is rate-limited mid-enumeration",
+    "url": "https://github.com/hivecommons/hive/issues/28459",
+    "labels": [
+      "help wanted",
+      "needs-human",
+      "stage/010-actionable",
+      "hive/partially-addressed",
+      "hive-pause/hosted-available-oke-11-placeh-4d04e5db",
+      "agent/unknown",
+      "agent/operations",
+      "operations"
+    ],
+    "created_at": "2026-12-30T04:29:22Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "[sec-check] CI runner image built from summerwind/actions-runner mutable tag with no digest pin",
+    "url": "https://github.com/hivecommons/hive/issues/28477",
+    "labels": [
+      "help wanted",
+      "agent/sec-check",
+      "security",
       "approved-direction",
       "stage/040-covered-by-pr",
       "agent/unknown"
     ],
-    "created_at": "2026-12-29T22:34:36Z"
+    "created_at": "2026-12-30T04:24:48Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -39992,17 +40109,17 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "[strategist] The pre-registered control-arm experiment shipped reporting-only in October and has sat unactivated — run the first cycle or record it dormant",
-    "url": "https://github.com/hivecommons/hive/issues/28157",
+    "title": "[architect] Gate proposal: unpinned cross-package wire contracts (headers, file paths, JSON schemas)",
+    "url": "https://github.com/hivecommons/hive/issues/28450",
     "labels": [
       "help wanted",
-      "agent/strategist",
-      "roadmap",
-      "approved-direction",
+      "agent/architect",
+      "architecture",
+      "tech-debt",
       "stage/040-covered-by-pr",
       "agent/unknown"
     ],
-    "created_at": "2026-12-29T15:58:11Z"
+    "created_at": "2026-12-30T04:03:58Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40012,16 +40129,14 @@
     "subcategory": "Workflow Orchestration",
     "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
     "ai_related": true,
-    "title": "✨ hivectl: auto-update relays started with the built-in launcher, and turn it on from an AI client",
-    "url": "https://github.com/hivecommons/hive/issues/28142",
+    "title": "[DCO] post-merge trailer failures on v6",
+    "url": "https://github.com/hivecommons/hive/issues/28428",
     "labels": [
-      "enhancement",
       "help wanted",
-      "kind/feature",
-      "stage/040-covered-by-pr",
-      "v6"
+      "ci-dco",
+      "stage/040-covered-by-pr"
     ],
-    "created_at": "2026-12-29T15:35:05Z"
+    "created_at": "2026-12-30T03:04:07Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40041,64 +40156,6 @@
       "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
     ],
     "created_at": "2026-12-29T15:32:53Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "🐛 A relay reviewing its own pull requests is shown as idle on the Connected contributor agents card",
-    "url": "https://github.com/hivecommons/hive/issues/28138",
-    "labels": [
-      "bug",
-      "help wanted",
-      "kind/bug",
-      "stage/040-covered-by-pr",
-      "v6"
-    ],
-    "created_at": "2026-12-29T15:29:08Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "✨ Live activity: say how long a fix attempt took, whether it pushed, and why not",
-    "url": "https://github.com/hivecommons/hive/issues/28095",
-    "labels": [
-      "enhancement",
-      "help wanted",
-      "kind/feature",
-      "stage/040-covered-by-pr",
-      "v6"
-    ],
-    "created_at": "2026-12-29T14:19:22Z"
-  },
-  {
-    "repo": "hivecommons/hive",
-    "tier": "Sandbox",
-    "lang": "Go",
-    "category": "AI Agent",
-    "subcategory": "Workflow Orchestration",
-    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
-    "ai_related": true,
-    "title": "[quality] JavaScript coverage is report-only: no floors for src/proxy and the other node:test suites",
-    "url": "https://github.com/hivecommons/hive/issues/28074",
-    "labels": [
-      "help wanted",
-      "quality",
-      "testing",
-      "agent/quality",
-      "stage/040-covered-by-pr",
-      "agent/unknown"
-    ],
-    "created_at": "2026-12-29T13:46:22Z"
   },
   {
     "repo": "hivecommons/hive",
@@ -40140,6 +40197,22 @@
       "hive-pause/hosted-available-oke-11-placeh-4d04e5db"
     ],
     "created_at": "2026-12-29T13:38:00Z"
+  },
+  {
+    "repo": "hivecommons/hive",
+    "tier": "Sandbox",
+    "lang": "Go",
+    "category": "AI Agent",
+    "subcategory": "Workflow Orchestration",
+    "description": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+    "ai_related": true,
+    "title": "v7 sync: v6 changes that crux needs are not ported unless the build breaks",
+    "url": "https://github.com/hivecommons/hive/issues/27855",
+    "labels": [
+      "help wanted",
+      "stage/010-actionable"
+    ],
+    "created_at": "2026-12-29T02:46:52Z"
   },
   {
     "repo": "hivecommons/hive",
